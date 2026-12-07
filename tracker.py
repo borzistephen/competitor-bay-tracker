@@ -1,11 +1,17 @@
 #!/usr/bin/env python3
 """Competitor sim bay occupancy tracker.
 
-Reads the public uSchedule booking calendars of Fairways On High (North Andover)
-and X-Golf Methuen, and logs, bay by bay, whether each simulator can still be
-booked for a 1-hour slot starting at the target time. A bay that cannot be
-booked is counted as "booked" (it may also be blocked for a league or
-maintenance; the calendar does not say which).
+Reads the public online booking calendars of nearby simulator venues and logs,
+bay by bay, whether each simulator can still be booked for a 1-hour slot
+starting at the target time. A bay that cannot be booked is counted as
+"booked" (it may also be blocked for a league or maintenance; the calendar
+does not say which). A bay with no bookable time all day is "closed" and is
+left out of the occupancy figures.
+
+Venues and sources:
+  - uSchedule (per-bay picker): Fairways On High, X-Golf Methuen, Paradise Family Golf
+  - uSchedule (no per-bay picker, so only "full" or "space"): The Clubhouse Middleton
+  - yourgolfbooking.com public bookings feed: Matchplay Andover
 
 Run it a few times before each target slot (see the GitHub Actions workflow).
 Each run appends one row per bay to data/occupancy_log.csv and rebuilds
@@ -46,11 +52,19 @@ TARGETS = [
 ]
 LOOKAHEAD_MIN = 135
 
-# alias -> list of (service_id or None for the default, label)
+# uSchedule alias -> (venue name, list of (service_id or None for the default, label))
 VENUES = {
     "fairwaysonhigh": ("Fairways On High", [(None, "Sim")]),
     "xgolfmethuen": ("X-Golf Methuen", [("36690", "Sim"), ("36729", "Private Room")]),
+    "paradisefamilygolf": ("Paradise Family Golf", [(None, "Sim")]),
+    "theclubhousege": ("The Clubhouse Middleton", [("23090", "Any bay")]),
 }
+# yourgolfbooking.com venue slug -> venue name
+YGB_VENUES = {
+    "matchplay": "Matchplay Andover",
+}
+YGB_API = "https://api.yourgolfbooking.com/venue"
+ANY_BAY = "Any bay"  # venue only shows whether some bay is free: status "full" or "space"
 
 FIELDS = ["checked_at_et", "minutes_before", "slot", "slot_label", "venue",
           "bay", "status"]
@@ -62,6 +76,7 @@ OPTION_RE = re.compile(r'<option[^>]*value="(-?\d+)"[^>]*>([^<]*)</option>')
 class Venue:
     def __init__(self, alias):
         self.alias = alias
+        self.any_bay = False
         self.s = requests.Session()
         self.s.headers["User-Agent"] = "Mozilla/5.0 (bay-occupancy-study)"
 
@@ -93,16 +108,52 @@ class Venue:
         html = self.page()
         key = slot.strftime("%m%d%Y%H%M")
         m = SELECT_RE.search(html)
-        if not m:  # no per-bay picker: the service is a single room
-            return {None: "open" if key in self.open_times(html) else "booked"}
+        if not m:  # no per-bay picker
+            times = self.open_times(html)
+            if not times:
+                return {None: "closed"}
+            if self.any_bay:
+                return {None: "space" if key in times else "full"}
+            return {None: "open" if key in times else "booked"}
         rid = m.group(1)
         bays = [(v, " ".join(n.split())) for v, n in OPTION_RE.findall(m.group(2)) if v != "-1"]
         out = {}
         for value, name in bays:
             self.set("resource", f"{rid}~{value}")
-            out[name] = "open" if key in self.open_times(self.page()) else "booked"
-        self.set("resource", f"{rid}~-1")
+            times = self.open_times(self.page())
+            out[name] = "closed" if not times else ("open" if key in times else "booked")
+        if any(v == "-1" for v, _ in OPTION_RE.findall(m.group(2))):
+            self.set("resource", f"{rid}~-1")
         return out
+
+
+def ygb_check(slug, slot):
+    """Matchplay etc.: read the public bookings feed and mark bays overlapping the hour."""
+    s = requests.Session()
+    s.headers["User-Agent"] = "Mozilla/5.0 (bay-occupancy-study)"
+    s.headers["Origin"] = "https://yourgolfbooking.com"
+    bays = s.get(f"{YGB_API}/{slug}/bays", timeout=30).json()
+    bays = [b for b in bays if b.get("bookable") and "WAITLIST" not in (b.get("label") or "").upper()]
+    day = slot.replace(hour=0, minute=0)
+    q = {"from": day.isoformat(), "to": (day + dt.timedelta(days=1, hours=8)).isoformat()}
+    bookings = s.get(f"{YGB_API}/{slug}/bookings/public", params=q, timeout=30).json()
+    start = slot.astimezone(dt.timezone.utc)
+    end = start + dt.timedelta(hours=1)
+    busy = set()
+    for b in bookings:
+        if b.get("type") != "bay" or "cancel" in (b.get("status") or ""):
+            continue
+        bs = dt.datetime.fromisoformat(b["start"].replace("Z", "+00:00"))
+        be = dt.datetime.fromisoformat(b["end"].replace("Z", "+00:00"))
+        if bs < end and be > start:
+            busy.add(b.get("bayId"))
+    out = {}
+    for b in bays:
+        name = b.get("label") or f"Bay {b.get('ref')}"
+        if name.isdigit():
+            name = f"Bay {name}"
+        out[name] = "booked" if b["id"] in busy else "open"
+    return out
 
 
 def due_slots(now):
@@ -135,7 +186,9 @@ def run(slots, now):
         for alias, (venue_name, services) in VENUES.items():
             for service_id, svc_label in services:
                 try:
-                    result = Venue(alias).check(service_id, slot)
+                    v = Venue(alias)
+                    v.any_bay = svc_label == ANY_BAY
+                    result = v.check(service_id, slot)
                 except Exception as e:  # log the failure instead of crashing the whole run
                     print(f"ERROR {venue_name} {svc_label}: {e}", file=sys.stderr)
                     result = {svc_label: f"error: {e.__class__.__name__}"}
@@ -149,6 +202,22 @@ def run(slots, now):
                         "bay": bay or svc_label,
                         "status": status,
                     })
+        for slug, venue_name in YGB_VENUES.items():
+            try:
+                result = ygb_check(slug, slot)
+            except Exception as e:
+                print(f"ERROR {venue_name}: {e}", file=sys.stderr)
+                result = {"Bays": f"error: {e.__class__.__name__}"}
+            for bay, status in result.items():
+                rows.append({
+                    "checked_at_et": now.strftime("%Y-%m-%d %H:%M"),
+                    "minutes_before": mins,
+                    "slot": slot.strftime("%Y-%m-%d %H:%M"),
+                    "slot_label": label,
+                    "venue": venue_name,
+                    "bay": bay,
+                    "status": status,
+                })
     return rows
 
 
@@ -179,9 +248,16 @@ def rebuild_summary():
         if r["checked_at_et"] != latest[k]:
             continue
         t = table.setdefault(k, {"label": r["slot_label"], "booked": 0, "total": 0,
-                                 "errors": 0, "mins": r["minutes_before"]})
+                                 "errors": 0, "closed": 0, "flag": None,
+                                 "mins": r["minutes_before"]})
         if r["status"].startswith("error"):
             t["errors"] += 1
+            continue
+        if r["status"] == "closed":
+            t["closed"] += 1
+            continue
+        if r["status"] in ("full", "space"):
+            t["flag"] = r["status"]
             continue
         t["total"] += 1
         t["booked"] += r["status"] == "booked"
@@ -197,8 +273,15 @@ def rebuild_summary():
     avg = {}
     for (slot, venue), t in sorted(table.items()):
         pct = f"{100 * t['booked'] / t['total']:.0f}%" if t["total"] else "n/a"
-        err = f" ({t['errors']} errors)" if t["errors"] else ""
-        lines.append(f"| {slot} | {t['label']} | {venue} | {t['booked']} | {t['total']}{err} "
+        note = f" ({t['errors']} errors)" if t["errors"] else ""
+        note += f" (+{t['closed']} closed)" if t["closed"] else ""
+        if t["flag"]:
+            booked, bays, pct = ("FULL" if t["flag"] == "full" else "has space"), "?", "n/a"
+        elif t["closed"] and not t["total"]:
+            booked, bays, pct = "closed", "", "n/a"
+        else:
+            booked, bays = t["booked"], t["total"]
+        lines.append(f"| {slot} | {t['label']} | {venue} | {booked} | {bays}{note} "
                      f"| {pct} | {t['mins']} |")
         if t["total"]:
             a = avg.setdefault((t["label"], venue), [0, 0])
@@ -208,6 +291,14 @@ def rebuild_summary():
     for (label, venue), (b, n) in sorted(avg.items()):
         checks = sum(1 for (s, v), t in table.items() if v == venue and t["label"] == label and t["total"])
         lines.append(f"| {label} | {venue} | {100 * b / n:.0f}% | {checks} |")
+    full = {}
+    for (slot, venue), t in table.items():
+        if t["flag"]:
+            f = full.setdefault((t["label"], venue), [0, 0])
+            f[0] += t["flag"] == "full"
+            f[1] += 1
+    for (label, venue), (nf, n) in sorted(full.items()):
+        lines.append(f"| {label} | {venue} | full {nf} of {n} times | {n} |")
     with open(SUMMARY, "w") as f:
         f.write("\n".join(lines) + "\n")
 
