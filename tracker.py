@@ -5,8 +5,9 @@ Reads the public online booking calendars of nearby simulator venues and logs,
 bay by bay, whether each simulator can still be booked for a 1-hour slot
 starting at the target time. A bay that cannot be booked is counted as
 "booked" (it may also be blocked for a league or maintenance; the calendar
-does not say which). Seasonal bays listed in CLOSED_BAYS (Paradise's outdoor
-pavilions) are "closed" when they have no bookable time, and are left out.
+does not say which). If no bay is bookable and the same time a week later is
+not offered either, the venue is "closed" at that time and left out. Seasonal
+bays in CLOSED_BAYS (Paradise's outdoor pavilions) are also "closed".
 
 Venues and sources:
   - uSchedule (per-bay picker): Fairways On High, X-Golf Methuen, Paradise Family Golf
@@ -42,14 +43,14 @@ START_DATE = dt.date(2026, 12, 8)
 END_DATE = dt.date(2027, 1, 16)
 
 # Target slots, local Eastern time. weekday(): Mon=0 ... Sun=6.
-# Friday is the weekday used for 11 AM because X-Golf Methuen opens at noon
-# Wed/Thu, 4 PM Tue and is closed Mon.
-TARGETS = [
-    (1, dt.time(19, 0), "Tue 7 PM"),
-    (3, dt.time(19, 0), "Thu 7 PM"),
-    (5, dt.time(13, 0), "Sat 1 PM"),
-    (4, dt.time(11, 0), "Fri 11 AM"),
-]
+# Every day at 1 PM (daytime) and 7 PM (evening peak), plus Friday 11 AM
+# (the only weekday morning X-Golf Methuen is open).
+DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+TARGETS = (
+    [(d, dt.time(13, 0), f"{DAYS[d]} 1 PM") for d in range(7)]
+    + [(d, dt.time(19, 0), f"{DAYS[d]} 7 PM") for d in range(7)]
+    + [(4, dt.time(11, 0), "Fri 11 AM")]
+)
 LOOKAHEAD_MIN = 240  # GitHub can start scheduled runs up to an hour late
 
 # uSchedule alias -> (venue name, list of (service_id or None for the default, label))
@@ -113,6 +114,12 @@ class Venue:
         m = SELECT_RE.search(html)
         if not m:  # no per-bay picker
             times = self.open_times(html)
+            if key not in times:
+                later = slot + dt.timedelta(days=7)
+                self.set("start_date", f"{later.month}/{later.day}/{later.year}")
+                self.set("single_date")
+                if later.strftime("%m%d%Y%H%M") not in self.open_times(self.page()):
+                    return {None: "closed"}
             if self.any_bay:
                 return {None: "space" if key in times else "full"}
             return {None: "open" if key in times else "booked"}
@@ -126,6 +133,21 @@ class Venue:
                 out[name] = "closed"
             else:
                 out[name] = "open" if key in times else "booked"
+        if out and not any(st == "open" for st in out.values()):
+            # Nothing bookable at this time. If the same time a week later is not
+            # offered on any bay either, the venue is closed then, not full.
+            later = slot + dt.timedelta(days=7)
+            self.set("start_date", f"{later.month}/{later.day}/{later.year}")
+            self.set("single_date")
+            lkey = later.strftime("%m%d%Y%H%M")
+            offered = False
+            for value, name in bays:
+                self.set("resource", f"{rid}~{value}")
+                if lkey in self.open_times(self.page()):
+                    offered = True
+                    break
+            if not offered:
+                out = {k: "closed" for k in out}
         if any(v == "-1" for v, _ in OPTION_RE.findall(m.group(2))):
             self.set("resource", f"{rid}~-1")
         return out

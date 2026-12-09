@@ -1,8 +1,8 @@
 # Competitor bay occupancy tracker
 
 Checks the public online booking calendars of nearby golf simulator venues
-before four weekly slots, for six weeks (Dec 8 2026 to Jan 16 2027), and logs
-how many bays are booked.
+before slots every day at 1 PM and 7 PM (plus Friday 11 AM), for six weeks
+(Dec 8 2026 to Jan 16 2027), and logs how many bays are booked.
 
 | Venue | Bays tracked | Source |
 |---|---|---|
@@ -16,12 +16,6 @@ Not tracked: Wamesit Lanes (its calendar hides whole blocks of evening times
 from online booking, so booked and not-offered look the same) and Trull Brook
 (its calendar only shows whether any bay is free, behind a session token).
 
-| Slot | Why |
-|---|---|
-| Tue 7 PM | weeknight peak |
-| Thu 7 PM | weeknight peak |
-| Sat 1 PM | weekend daytime |
-| Fri 11 AM | weekday daytime (Fri is the only weekday X-Golf opens before noon) |
 
 ## How it counts
 For every bay, it asks the calendar whether that bay can be booked for a
@@ -30,7 +24,8 @@ Limits:
 - A bay held for a league, event or maintenance looks the same as a booking.
 - Walk-ins and phone bookings not entered in the calendar are not seen.
 - A bay booked from 7:30 PM also blocks a 7:00 PM 1-hour slot, so it counts.
-- A bay with no bookable time all day counts as "closed" and is left out.
+- If no bay is bookable and the same time a week later isn't offered either,
+  the venue counts as "closed" then (e.g. X-Golf on Mondays) and is left out.
 
 ## Where the results go
 - `data/occupancy_log.csv`: one row per bay per check (about 4 checks per slot).
