@@ -13,6 +13,7 @@ Venues and sources:
   - uSchedule (per-bay picker): Fairways On High, X-Golf Methuen, Paradise Family Golf
   - uSchedule (no per-bay picker, so only "full" or "space"): The Clubhouse Middleton
   - yourgolfbooking.com public bookings feed: Matchplay Andover
+  - Back Nine Golf public availability feed: Back Nine Southborough (24/7 self-serve)
 
 Run it a few times before each target slot (see the GitHub Actions workflow).
 Each run appends one row per bay to data/occupancy_log.csv and rebuilds
@@ -70,6 +71,10 @@ YGB_VENUES = {
     "matchplay": "Matchplay Andover",
 }
 YGB_API = "https://api.yourgolfbooking.com/venue"
+# Back Nine Golf franchise slug -> venue name (public per-bay bookings feed)
+B9_VENUES = {
+    "southborough-ma": "Back Nine Southborough",
+}
 ANY_BAY = "Any bay"
 # Bays that are seasonal and never bookable in winter: logged as "closed" and left out.
 # Any other bay with no open time left that day is fully booked, not closed.
@@ -216,6 +221,31 @@ def label_for(slot):
     return slot.strftime("%a %-I:%M %p")
 
 
+def b9_check(slug, slots):
+    """Back Nine Golf: the public availability feed lists each bay's bookings for a date."""
+    s = requests.Session()
+    s.headers["User-Agent"] = "Mozilla/5.0 (bay-occupancy-study)"
+    s.headers["Accept"] = "application/json"
+    r = s.post(f"https://thebackninegolf.com/local/{slug}/bookings/fetch_availability",
+               json={"date": slots[0].strftime("%Y-%m-%d"), "franchise_slug": slug,
+                     "booking_type": "booking"}, timeout=30)
+    r.raise_for_status()
+    data = r.json()
+    if data.get("error"):
+        raise RuntimeError(str(data.get("message") or "availability error"))
+    data = data.get("data") or {}
+    bays = {str(b["id"]): b.get("title") or f"Bay {b['id']}" for b in data.get("bays", [])
+            if b.get("is_active") and b.get("is_live")}
+    spans = [(str(b.get("resourceId")), dt.datetime.fromisoformat(b["start"]),
+              dt.datetime.fromisoformat(b["end"])) for b in data.get("booked", [])]
+    out = {}
+    for slot in slots:
+        end = slot + dt.timedelta(hours=1)
+        busy = {rid for rid, bs, be in spans if bs < end and be > slot}
+        out[slot] = {name: ("booked" if rid in busy else "open") for rid, name in bays.items()}
+    return out
+
+
 def run(slots, now):
     rows = []
 
@@ -248,6 +278,15 @@ def run(slots, now):
                 for slot, res in result.items():
                     for bay, status in res.items():
                         add(slot, labels[slot], venue_name, bay or svc_label, status)
+        for slug, venue_name in B9_VENUES.items():
+            try:
+                result = b9_check(slug, day_slots)
+            except Exception as e:
+                print(f"ERROR {venue_name}: {e}", file=sys.stderr)
+                result = {sl: {"Bays": f"error: {e.__class__.__name__}"} for sl in day_slots}
+            for slot, res in result.items():
+                for bay, status in res.items():
+                    add(slot, labels[slot], venue_name, bay, status)
         for slug, venue_name in YGB_VENUES.items():
             try:
                 result = ygb_check(slug, day_slots)

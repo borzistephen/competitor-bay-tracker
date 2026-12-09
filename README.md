@@ -13,9 +13,11 @@ starts a run late.
 | X-Golf Methuen | 7 sims + private room, per bay | uSchedule |
 | Paradise Family Golf, Middleton | 4 sim suites + 2 pavilions (pavilions show "closed" in winter), per bay | uSchedule |
 | Matchplay, Andover | 7 bays + private suite, per bay | yourgolfbooking.com public bookings feed |
+| Back Nine, Southborough (24/7 self-serve) | 4 public bays, per bay | Back Nine's public bookings feed |
 | The Clubhouse, Middleton | only "full" or "has space" (no per-bay calendar) | uSchedule |
 
-Not tracked: Wamesit Lanes (its calendar hides whole blocks of evening times
+Not tracked: Club 72 (Tyngsborough), whose bay availability sits behind a
+"verify you are human" check; Wamesit Lanes (its calendar hides whole blocks of evening times
 from online booking, so booked and not-offered look the same) and Trull Brook
 (its calendar only shows whether any bay is free, behind a session token).
 
