@@ -43,15 +43,20 @@ START_DATE = dt.date(2026, 12, 8)
 END_DATE = dt.date(2027, 1, 16)
 
 # Target slots, local Eastern time. weekday(): Mon=0 ... Sun=6.
-# Every day at 1 PM (daytime) and 7 PM (evening peak), plus Friday 11 AM
-# (the only weekday morning X-Golf Methuen is open).
+# Every day, every two hours from 9 AM to 9 PM: morning, late morning, lunch,
+# afternoon, late afternoon, evening peak and late evening.
 DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
-TARGETS = (
-    [(d, dt.time(13, 0), f"{DAYS[d]} 1 PM") for d in range(7)]
-    + [(d, dt.time(19, 0), f"{DAYS[d]} 7 PM") for d in range(7)]
-    + [(4, dt.time(11, 0), "Fri 11 AM")]
-)
-LOOKAHEAD_MIN = 240  # GitHub can start scheduled runs up to an hour late
+HOURS = [9, 11, 13, 15, 17, 19, 21]
+
+
+def _hour_label(h):
+    return f"{(h - 1) % 12 + 1} {'AM' if h < 12 else 'PM'}"
+
+
+TARGETS = [(d, dt.time(h, 0), f"{DAYS[d]} {_hour_label(h)}") for d in range(7) for h in HOURS]
+# Each run checks every slot still ahead today, so a late or skipped GitHub run
+# only costs freshness, not data: the summary uses the last check before a slot.
+LOOKAHEAD_MIN = 16 * 60
 
 # uSchedule alias -> (venue name, list of (service_id or None for the default, label))
 VENUES = {
@@ -101,90 +106,96 @@ class Venue:
     def open_times(html):
         return {t for cls, t in SLOT_RE.findall(html) if "no_time" not in cls}
 
-    def check(self, service_id, slot):
-        """Return {bay_name: 'open'|'booked'} for a 1-hour slot."""
+    def day_times(self, date, rid_bays=None):
+        """Open start times for a date: {bay_value: set(times)} (None key if no bay picker)."""
+        self.set("start_date", f"{date.month}/{date.day}/{date.year}")
+        self.set("single_date")
+        html = self.page()
+        m = SELECT_RE.search(html)
+        if not m:
+            return None, [], {None: self.open_times(html)}
+        rid = m.group(1)
+        opts = OPTION_RE.findall(m.group(2))
+        bays = [(v, " ".join(n.split())) for v, n in opts if v != "-1"]
+        times = {}
+        for value, _ in bays:
+            self.set("resource", f"{rid}~{value}")
+            times[value] = self.open_times(self.page())
+        if any(v == "-1" for v, _ in opts):
+            self.set("resource", f"{rid}~-1")
+        return rid, bays, times
+
+    def check_day(self, service_id, slots):
+        """For slots on one date: {slot: {bay_name: status}}.
+
+        status is open/booked for per-bay venues, space/full for any-bay ones, or
+        closed when no bay is bookable then and the same time a week later is not
+        offered either (or for a seasonal bay in CLOSED_BAYS with no times)."""
         self.page()  # start a session
         if service_id:
             self.set("service_id", service_id)
         self.set("length", "60")
-        self.set("start_date", f"{slot.month}/{slot.day}/{slot.year}")
-        self.set("single_date")
-        html = self.page()
-        key = slot.strftime("%m%d%Y%H%M")
-        m = SELECT_RE.search(html)
-        if not m:  # no per-bay picker
-            times = self.open_times(html)
-            if key not in times:
-                later = slot + dt.timedelta(days=7)
-                self.set("start_date", f"{later.month}/{later.day}/{later.year}")
-                self.set("single_date")
-                if later.strftime("%m%d%Y%H%M") not in self.open_times(self.page()):
-                    return {None: "closed"}
-            if self.any_bay:
-                return {None: "space" if key in times else "full"}
-            return {None: "open" if key in times else "booked"}
-        rid = m.group(1)
-        bays = [(v, " ".join(n.split())) for v, n in OPTION_RE.findall(m.group(2)) if v != "-1"]
+        date = slots[0].date()
+        rid, bays, times = self.day_times(date)
+        later = None  # times a week later, fetched only if needed
+        names = dict(bays) if bays else {None: None}
         out = {}
-        for value, name in bays:
-            self.set("resource", f"{rid}~{value}")
-            times = self.open_times(self.page())
-            if any(c in name.lower() for c in CLOSED_BAYS) and not times:
-                out[name] = "closed"
-            else:
-                out[name] = "open" if key in times else "booked"
-        if out and not any(st == "open" for st in out.values()):
-            # Nothing bookable at this time. If the same time a week later is not
-            # offered on any bay either, the venue is closed then, not full.
-            later = slot + dt.timedelta(days=7)
-            self.set("start_date", f"{later.month}/{later.day}/{later.year}")
-            self.set("single_date")
-            lkey = later.strftime("%m%d%Y%H%M")
-            offered = False
-            for value, name in bays:
-                self.set("resource", f"{rid}~{value}")
-                if lkey in self.open_times(self.page()):
-                    offered = True
-                    break
-            if not offered:
-                out = {k: "closed" for k in out}
-        if any(v == "-1" for v, _ in OPTION_RE.findall(m.group(2))):
-            self.set("resource", f"{rid}~-1")
+        for slot in slots:
+            key = slot.strftime("%m%d%Y%H%M")
+            res = {}
+            for value, name in names.items():
+                t = times[value]
+                if name and any(c in name.lower() for c in CLOSED_BAYS) and not t:
+                    res[name] = "closed"
+                elif self.any_bay:
+                    res[name] = "space" if key in t else "full"
+                else:
+                    res[name] = "open" if key in t else "booked"
+            if res and not any(v in ("open", "space") for v in res.values()):
+                if later is None:
+                    later = self.day_times(date + dt.timedelta(days=7))[2]
+                lkey = (slot + dt.timedelta(days=7)).strftime("%m%d%Y%H%M")
+                if not any(lkey in t for t in later.values()):
+                    res = {k: "closed" for k in res}
+            out[slot] = res
         return out
 
 
-def ygb_check(slug, slot):
-    """Matchplay etc.: read the public bookings feed and mark bays overlapping the hour."""
+def ygb_check(slug, slots):
+    """Matchplay etc.: read the public bookings feed once and mark bays overlapping each hour."""
     s = requests.Session()
     s.headers["User-Agent"] = "Mozilla/5.0 (bay-occupancy-study)"
     s.headers["Origin"] = "https://yourgolfbooking.com"
     bays = s.get(f"{YGB_API}/{slug}/bays", timeout=30).json()
     bays = [b for b in bays if b.get("bookable") and "WAITLIST" not in (b.get("label") or "").upper()]
-    day = slot.replace(hour=0, minute=0)
+    day = slots[0].replace(hour=0, minute=0)
     q = {"from": day.isoformat(), "to": (day + dt.timedelta(days=1, hours=8)).isoformat()}
     bookings = s.get(f"{YGB_API}/{slug}/bookings/public", params=q, timeout=30).json()
-    start = slot.astimezone(dt.timezone.utc)
-    end = start + dt.timedelta(hours=1)
-    busy = set()
+    spans = []
     for b in bookings:
         if b.get("type") != "bay" or "cancel" in (b.get("status") or ""):
             continue
-        bs = dt.datetime.fromisoformat(b["start"].replace("Z", "+00:00"))
-        be = dt.datetime.fromisoformat(b["end"].replace("Z", "+00:00"))
-        if bs < end and be > start:
-            busy.add(b.get("bayId"))
+        spans.append((b.get("bayId"),
+                      dt.datetime.fromisoformat(b["start"].replace("Z", "+00:00")),
+                      dt.datetime.fromisoformat(b["end"].replace("Z", "+00:00"))))
     out = {}
-    for b in bays:
-        name = b.get("label") or f"Bay {b.get('ref')}"
-        if name.isdigit():
-            name = f"Bay {name}"
-        out[name] = "booked" if b["id"] in busy else "open"
+    for slot in slots:
+        start = slot.astimezone(dt.timezone.utc)
+        end = start + dt.timedelta(hours=1)
+        busy = {bid for bid, bs, be in spans if bs < end and be > start}
+        res = {}
+        for b in bays:
+            name = b.get("label") or f"Bay {b.get('ref')}"
+            if name.isdigit():
+                name = f"Bay {name}"
+            res[name] = "booked" if b["id"] in busy else "open"
+        out[slot] = res
     return out
 
 
 def due_slots(now):
     found = []
-    for day_offset in (0, 1):
+    for day_offset in (0,):
         d = (now + dt.timedelta(days=day_offset)).date()
         if not (START_DATE <= d <= END_DATE):
             continue
@@ -207,43 +218,45 @@ def label_for(slot):
 
 def run(slots, now):
     rows = []
-    for slot, label in slots:
-        mins = round((slot - now).total_seconds() / 60)
+
+    def add(slot, label, venue_name, bay, status):
+        rows.append({
+            "checked_at_et": now.strftime("%Y-%m-%d %H:%M"),
+            "minutes_before": round((slot - now).total_seconds() / 60),
+            "slot": slot.strftime("%Y-%m-%d %H:%M"),
+            "slot_label": label,
+            "venue": venue_name,
+            "bay": bay,
+            "status": status,
+        })
+
+    labels = dict(slots)
+    by_date = {}
+    for slot, _ in slots:
+        by_date.setdefault(slot.date(), []).append(slot)
+    for day_slots in by_date.values():
+        day_slots.sort()
         for alias, (venue_name, services) in VENUES.items():
             for service_id, svc_label in services:
                 try:
                     v = Venue(alias)
                     v.any_bay = svc_label == ANY_BAY
-                    result = v.check(service_id, slot)
+                    result = v.check_day(service_id, day_slots)
                 except Exception as e:  # log the failure instead of crashing the whole run
                     print(f"ERROR {venue_name} {svc_label}: {e}", file=sys.stderr)
-                    result = {svc_label: f"error: {e.__class__.__name__}"}
-                for bay, status in result.items():
-                    rows.append({
-                        "checked_at_et": now.strftime("%Y-%m-%d %H:%M"),
-                        "minutes_before": mins,
-                        "slot": slot.strftime("%Y-%m-%d %H:%M"),
-                        "slot_label": label,
-                        "venue": venue_name,
-                        "bay": bay or svc_label,
-                        "status": status,
-                    })
+                    result = {sl: {svc_label: f"error: {e.__class__.__name__}"} for sl in day_slots}
+                for slot, res in result.items():
+                    for bay, status in res.items():
+                        add(slot, labels[slot], venue_name, bay or svc_label, status)
         for slug, venue_name in YGB_VENUES.items():
             try:
-                result = ygb_check(slug, slot)
+                result = ygb_check(slug, day_slots)
             except Exception as e:
                 print(f"ERROR {venue_name}: {e}", file=sys.stderr)
-                result = {"Bays": f"error: {e.__class__.__name__}"}
-            for bay, status in result.items():
-                rows.append({
-                    "checked_at_et": now.strftime("%Y-%m-%d %H:%M"),
-                    "minutes_before": mins,
-                    "slot": slot.strftime("%Y-%m-%d %H:%M"),
-                    "slot_label": label,
-                    "venue": venue_name,
-                    "bay": bay,
-                    "status": status,
-                })
+                result = {sl: {"Bays": f"error: {e.__class__.__name__}"} for sl in day_slots}
+            for slot, res in result.items():
+                for bay, status in res.items():
+                    add(slot, labels[slot], venue_name, bay, status)
     return rows
 
 
