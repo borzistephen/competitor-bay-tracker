@@ -4,7 +4,7 @@ Bays that could not be booked for a 1-hour slot at the target time, from the las
 
 | Slot | When | Venue | Booked | Bays | Occupancy | Checked (min before) |
 |---|---|---|---|---|---|---|
-| 2026-12-08 19:00 | Tue 7 PM | Fairways On High | 6 | 6 (+1 closed) | 100% | 56 |
+| 2026-12-08 19:00 | Tue 7 PM | Fairways On High | 7 | 7 | 100% | 56 |
 | 2026-12-08 19:00 | Tue 7 PM | Matchplay Andover | 8 | 8 | 100% | 56 |
 | 2026-12-08 19:00 | Tue 7 PM | Paradise Family Golf | 0 | 4 (+2 closed) | 0% | 56 |
 | 2026-12-08 19:00 | Tue 7 PM | The Clubhouse Middleton | has space | ? | n/a | 56 |

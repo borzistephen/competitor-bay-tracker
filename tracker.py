@@ -5,8 +5,8 @@ Reads the public online booking calendars of nearby simulator venues and logs,
 bay by bay, whether each simulator can still be booked for a 1-hour slot
 starting at the target time. A bay that cannot be booked is counted as
 "booked" (it may also be blocked for a league or maintenance; the calendar
-does not say which). A bay with no bookable time all day is "closed" and is
-left out of the occupancy figures.
+does not say which). Seasonal bays listed in CLOSED_BAYS (Paradise's outdoor
+pavilions) are "closed" when they have no bookable time, and are left out.
 
 Venues and sources:
   - uSchedule (per-bay picker): Fairways On High, X-Golf Methuen, Paradise Family Golf
@@ -50,7 +50,7 @@ TARGETS = [
     (5, dt.time(13, 0), "Sat 1 PM"),
     (4, dt.time(11, 0), "Fri 11 AM"),
 ]
-LOOKAHEAD_MIN = 135
+LOOKAHEAD_MIN = 240  # GitHub can start scheduled runs up to an hour late
 
 # uSchedule alias -> (venue name, list of (service_id or None for the default, label))
 VENUES = {
@@ -64,7 +64,10 @@ YGB_VENUES = {
     "matchplay": "Matchplay Andover",
 }
 YGB_API = "https://api.yourgolfbooking.com/venue"
-ANY_BAY = "Any bay"  # venue only shows whether some bay is free: status "full" or "space"
+ANY_BAY = "Any bay"
+# Bays that are seasonal and never bookable in winter: logged as "closed" and left out.
+# Any other bay with no open time left that day is fully booked, not closed.
+CLOSED_BAYS = ("pavillion", "pavilion")  # venue only shows whether some bay is free: status "full" or "space"
 
 FIELDS = ["checked_at_et", "minutes_before", "slot", "slot_label", "venue",
           "bay", "status"]
@@ -110,8 +113,6 @@ class Venue:
         m = SELECT_RE.search(html)
         if not m:  # no per-bay picker
             times = self.open_times(html)
-            if not times:
-                return {None: "closed"}
             if self.any_bay:
                 return {None: "space" if key in times else "full"}
             return {None: "open" if key in times else "booked"}
@@ -121,7 +122,10 @@ class Venue:
         for value, name in bays:
             self.set("resource", f"{rid}~{value}")
             times = self.open_times(self.page())
-            out[name] = "closed" if not times else ("open" if key in times else "booked")
+            if any(c in name.lower() for c in CLOSED_BAYS) and not times:
+                out[name] = "closed"
+            else:
+                out[name] = "open" if key in times else "booked"
         if any(v == "-1" for v, _ in OPTION_RE.findall(m.group(2))):
             self.set("resource", f"{rid}~-1")
         return out
