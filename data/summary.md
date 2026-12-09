@@ -9,13 +9,22 @@ Bays that could not be booked for a 1-hour slot at the target time, from the las
 | 2026-12-08 19:00 | Tue 7 PM | Paradise Family Golf | 0 | 4 (+2 closed) | 0% | 56 |
 | 2026-12-08 19:00 | Tue 7 PM | The Clubhouse Middleton | has space | ? | n/a | 56 |
 | 2026-12-08 19:00 | Tue 7 PM | X-Golf Methuen | 0 | 8 | 0% | 56 |
+| 2026-12-14 19:00 | Mon 7 PM | Fairways On High | 3 | 7 | 43% | 8453 |
+| 2026-12-14 19:00 | Mon 7 PM | Matchplay Andover | 4 | 8 | 50% | 8453 |
+| 2026-12-14 19:00 | Mon 7 PM | Paradise Family Golf | 2 | 4 (+2 closed) | 50% | 8453 |
+| 2026-12-14 19:00 | Mon 7 PM | The Clubhouse Middleton | has space | ? | n/a | 8453 |
+| 2026-12-14 19:00 | Mon 7 PM | X-Golf Methuen | closed |  (+8 closed) | n/a | 8453 |
 
 ## Average by time slot
 
 | When | Venue | Avg occupancy | Checks |
 |---|---|---|---|
+| Mon 7 PM | Fairways On High | 43% | 1 |
+| Mon 7 PM | Matchplay Andover | 50% | 1 |
+| Mon 7 PM | Paradise Family Golf | 50% | 1 |
 | Tue 7 PM | Fairways On High | 100% | 1 |
 | Tue 7 PM | Matchplay Andover | 100% | 1 |
 | Tue 7 PM | Paradise Family Golf | 0% | 1 |
 | Tue 7 PM | X-Golf Methuen | 0% | 1 |
+| Mon 7 PM | The Clubhouse Middleton | full 0 of 1 times | 1 |
 | Tue 7 PM | The Clubhouse Middleton | full 0 of 1 times | 1 |
