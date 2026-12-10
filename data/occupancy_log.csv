@@ -6,14 +6,6 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-07 15:04,1676,2026-12-08 19:00,Tue 7 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),booked
 2026-12-07 15:04,1676,2026-12-08 19:00,Tue 7 PM,Fairways On High,Sim 6,booked
 2026-12-07 15:04,1676,2026-12-08 19:00,Tue 7 PM,Fairways On High,Sim 7,booked
-2026-12-07 15:04,1676,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 1,open
-2026-12-07 15:04,1676,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-07 15:04,1676,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 3,open
-2026-12-07 15:04,1676,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 4,open
-2026-12-07 15:04,1676,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 5,open
-2026-12-07 15:04,1676,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 6,open
-2026-12-07 15:04,1676,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 7,open
-2026-12-07 15:04,1676,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,Private Bay,open
 2026-12-07 15:12,1668,2026-12-08 19:00,Tue 7 PM,Fairways On High,Sim 1,booked
 2026-12-07 15:12,1668,2026-12-08 19:00,Tue 7 PM,Fairways On High,Sim 2,open
 2026-12-07 15:12,1668,2026-12-08 19:00,Tue 7 PM,Fairways On High,Sim 3 ( 18 + Back Bar Area ),booked
@@ -21,14 +13,6 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-07 15:12,1668,2026-12-08 19:00,Tue 7 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),booked
 2026-12-07 15:12,1668,2026-12-08 19:00,Tue 7 PM,Fairways On High,Sim 6,booked
 2026-12-07 15:12,1668,2026-12-08 19:00,Tue 7 PM,Fairways On High,Sim 7,booked
-2026-12-07 15:12,1668,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 1,open
-2026-12-07 15:12,1668,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-07 15:12,1668,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 3,open
-2026-12-07 15:12,1668,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 4,open
-2026-12-07 15:12,1668,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 5,open
-2026-12-07 15:12,1668,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 6,open
-2026-12-07 15:12,1668,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 7,open
-2026-12-07 15:12,1668,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,Private Bay,open
 2026-12-07 15:12,1668,2026-12-08 19:00,Tue 7 PM,Paradise Family Golf,Simulator Suite 1,open
 2026-12-07 15:12,1668,2026-12-08 19:00,Tue 7 PM,Paradise Family Golf,Simulator Suite 2,open
 2026-12-07 15:12,1668,2026-12-08 19:00,Tue 7 PM,Paradise Family Golf,Simulator Suite 3,open
@@ -51,14 +35,6 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-08 18:04,56,2026-12-08 19:00,Tue 7 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),booked
 2026-12-08 18:04,56,2026-12-08 19:00,Tue 7 PM,Fairways On High,Sim 6,booked
 2026-12-08 18:04,56,2026-12-08 19:00,Tue 7 PM,Fairways On High,Sim 7,booked
-2026-12-08 18:04,56,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 1,open
-2026-12-08 18:04,56,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-08 18:04,56,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 3,open
-2026-12-08 18:04,56,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 4,open
-2026-12-08 18:04,56,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 5,open
-2026-12-08 18:04,56,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 6,open
-2026-12-08 18:04,56,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,BAY 7,open
-2026-12-08 18:04,56,2026-12-08 19:00,Tue 7 PM,X-Golf Methuen,Private Bay,open
 2026-12-08 18:04,56,2026-12-08 19:00,Tue 7 PM,Paradise Family Golf,Simulator Suite 1,open
 2026-12-08 18:04,56,2026-12-08 19:00,Tue 7 PM,Paradise Family Golf,Simulator Suite 2,open
 2026-12-08 18:04,56,2026-12-08 19:00,Tue 7 PM,Paradise Family Golf,Simulator Suite 3,open
@@ -81,14 +57,6 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),open
 2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Fairways On High,Sim 6,booked
 2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Fairways On High,Sim 7,booked
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,X-Golf Methuen,BAY 1,closed
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,X-Golf Methuen,BAY 2 - RH Only,closed
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,X-Golf Methuen,BAY 3,closed
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,X-Golf Methuen,BAY 4,closed
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,X-Golf Methuen,BAY 5,closed
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,X-Golf Methuen,BAY 6,closed
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,X-Golf Methuen,BAY 7,closed
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,X-Golf Methuen,Private Bay,closed
 2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Paradise Family Golf,Simulator Suite 1,booked
 2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Paradise Family Golf,Simulator Suite 2,open
 2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Paradise Family Golf,Simulator Suite 3,open
@@ -111,14 +79,6 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-09 11:12,108,2026-12-09 13:00,Wed 1 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),closed
 2026-12-09 11:12,108,2026-12-09 13:00,Wed 1 PM,Fairways On High,Sim 6,closed
 2026-12-09 11:12,108,2026-12-09 13:00,Wed 1 PM,Fairways On High,Sim 7,closed
-2026-12-09 11:12,108,2026-12-09 13:00,Wed 1 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 11:12,108,2026-12-09 13:00,Wed 1 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 11:12,108,2026-12-09 13:00,Wed 1 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 11:12,108,2026-12-09 13:00,Wed 1 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 11:12,108,2026-12-09 13:00,Wed 1 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 11:12,108,2026-12-09 13:00,Wed 1 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 11:12,108,2026-12-09 13:00,Wed 1 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 11:12,108,2026-12-09 13:00,Wed 1 PM,X-Golf Methuen,Private Bay,open
 2026-12-09 11:12,108,2026-12-09 13:00,Wed 1 PM,Paradise Family Golf,Simulator Suite 1,open
 2026-12-09 11:12,108,2026-12-09 13:00,Wed 1 PM,Paradise Family Golf,Simulator Suite 2,open
 2026-12-09 11:12,108,2026-12-09 13:00,Wed 1 PM,Paradise Family Golf,Simulator Suite 3,open
@@ -141,14 +101,6 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-09 12:58,2,2026-12-09 13:00,Wed 1 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),closed
 2026-12-09 12:58,2,2026-12-09 13:00,Wed 1 PM,Fairways On High,Sim 6,closed
 2026-12-09 12:58,2,2026-12-09 13:00,Wed 1 PM,Fairways On High,Sim 7,closed
-2026-12-09 12:58,2,2026-12-09 13:00,Wed 1 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 12:58,2,2026-12-09 13:00,Wed 1 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 12:58,2,2026-12-09 13:00,Wed 1 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 12:58,2,2026-12-09 13:00,Wed 1 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 12:58,2,2026-12-09 13:00,Wed 1 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 12:58,2,2026-12-09 13:00,Wed 1 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 12:58,2,2026-12-09 13:00,Wed 1 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 12:58,2,2026-12-09 13:00,Wed 1 PM,X-Golf Methuen,Private Bay,open
 2026-12-09 12:58,2,2026-12-09 13:00,Wed 1 PM,Paradise Family Golf,Simulator Suite 1,open
 2026-12-09 12:58,2,2026-12-09 13:00,Wed 1 PM,Paradise Family Golf,Simulator Suite 2,open
 2026-12-09 12:58,2,2026-12-09 13:00,Wed 1 PM,Paradise Family Golf,Simulator Suite 3,open
@@ -192,38 +144,6 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-09 13:49,431,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),open
 2026-12-09 13:49,431,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 6,open
 2026-12-09 13:49,431,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 7,open
-2026-12-09 13:49,71,2026-12-09 15:00,Wed 3 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 13:49,71,2026-12-09 15:00,Wed 3 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 13:49,71,2026-12-09 15:00,Wed 3 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 13:49,71,2026-12-09 15:00,Wed 3 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 13:49,71,2026-12-09 15:00,Wed 3 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 13:49,71,2026-12-09 15:00,Wed 3 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 13:49,71,2026-12-09 15:00,Wed 3 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 13:49,191,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 13:49,191,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 13:49,191,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 13:49,191,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 13:49,191,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 13:49,191,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 13:49,191,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 13:49,311,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 13:49,311,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 13:49,311,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 13:49,311,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 13:49,311,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 13:49,311,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 13:49,311,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 13:49,431,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 13:49,431,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 13:49,431,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 13:49,431,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 13:49,431,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 13:49,431,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 13:49,431,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 13:49,71,2026-12-09 15:00,Wed 3 PM,X-Golf Methuen,Private Bay,open
-2026-12-09 13:49,191,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,Private Bay,open
-2026-12-09 13:49,311,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,Private Bay,open
-2026-12-09 13:49,431,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,Private Bay,open
 2026-12-09 13:49,71,2026-12-09 15:00,Wed 3 PM,Paradise Family Golf,Simulator Suite 1,open
 2026-12-09 13:49,71,2026-12-09 15:00,Wed 3 PM,Paradise Family Golf,Simulator Suite 2,open
 2026-12-09 13:49,71,2026-12-09 15:00,Wed 3 PM,Paradise Family Golf,Simulator Suite 3,open
@@ -312,38 +232,6 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-09 13:55,425,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),open
 2026-12-09 13:55,425,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 6,open
 2026-12-09 13:55,425,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 7,open
-2026-12-09 13:55,65,2026-12-09 15:00,Wed 3 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 13:55,65,2026-12-09 15:00,Wed 3 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 13:55,65,2026-12-09 15:00,Wed 3 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 13:55,65,2026-12-09 15:00,Wed 3 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 13:55,65,2026-12-09 15:00,Wed 3 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 13:55,65,2026-12-09 15:00,Wed 3 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 13:55,65,2026-12-09 15:00,Wed 3 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 13:55,185,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 13:55,185,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 13:55,185,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 13:55,185,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 13:55,185,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 13:55,185,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 13:55,185,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 13:55,305,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 13:55,305,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 13:55,305,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 13:55,305,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 13:55,305,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 13:55,305,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 13:55,305,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 13:55,425,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 13:55,425,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 13:55,425,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 13:55,425,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 13:55,425,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 13:55,425,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 13:55,425,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 13:55,65,2026-12-09 15:00,Wed 3 PM,X-Golf Methuen,Private Bay,open
-2026-12-09 13:55,185,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,Private Bay,open
-2026-12-09 13:55,305,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,Private Bay,open
-2026-12-09 13:55,425,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,Private Bay,open
 2026-12-09 13:55,65,2026-12-09 15:00,Wed 3 PM,Paradise Family Golf,Simulator Suite 1,open
 2026-12-09 13:55,65,2026-12-09 15:00,Wed 3 PM,Paradise Family Golf,Simulator Suite 2,open
 2026-12-09 13:55,65,2026-12-09 15:00,Wed 3 PM,Paradise Family Golf,Simulator Suite 3,open
@@ -441,30 +329,6 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-09 15:18,342,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),open
 2026-12-09 15:18,342,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 6,open
 2026-12-09 15:18,342,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 7,open
-2026-12-09 15:18,102,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 15:18,102,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 15:18,102,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 15:18,102,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 15:18,102,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 15:18,102,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 15:18,102,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 15:18,222,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 15:18,222,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 15:18,222,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 15:18,222,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 15:18,222,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 15:18,222,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 15:18,222,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 15:18,342,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 15:18,342,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 15:18,342,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 15:18,342,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 15:18,342,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 15:18,342,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 15:18,342,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 15:18,102,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,Private Bay,open
-2026-12-09 15:18,222,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,Private Bay,open
-2026-12-09 15:18,342,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,Private Bay,open
 2026-12-09 15:18,102,2026-12-09 17:00,Wed 5 PM,Paradise Family Golf,Simulator Suite 1,open
 2026-12-09 15:18,102,2026-12-09 17:00,Wed 5 PM,Paradise Family Golf,Simulator Suite 2,open
 2026-12-09 15:18,102,2026-12-09 17:00,Wed 5 PM,Paradise Family Golf,Simulator Suite 3,open
@@ -543,30 +407,6 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-09 16:42,258,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),open
 2026-12-09 16:42,258,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 6,open
 2026-12-09 16:42,258,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 7,open
-2026-12-09 16:42,18,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 16:42,18,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 16:42,18,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 16:42,18,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 16:42,18,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 16:42,18,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 16:42,18,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 16:42,138,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 16:42,138,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 16:42,138,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 16:42,138,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 16:42,138,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 16:42,138,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 16:42,138,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 16:42,258,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 16:42,258,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 16:42,258,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 16:42,258,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 16:42,258,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 16:42,258,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 16:42,258,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 16:42,18,2026-12-09 17:00,Wed 5 PM,X-Golf Methuen,Private Bay,open
-2026-12-09 16:42,138,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,Private Bay,open
-2026-12-09 16:42,258,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,Private Bay,open
 2026-12-09 16:42,18,2026-12-09 17:00,Wed 5 PM,Paradise Family Golf,Simulator Suite 1,open
 2026-12-09 16:42,18,2026-12-09 17:00,Wed 5 PM,Paradise Family Golf,Simulator Suite 2,open
 2026-12-09 16:42,18,2026-12-09 17:00,Wed 5 PM,Paradise Family Golf,Simulator Suite 3,open
@@ -638,22 +478,6 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-09 18:12,168,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),open
 2026-12-09 18:12,168,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 6,open
 2026-12-09 18:12,168,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 7,open
-2026-12-09 18:12,48,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 18:12,48,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 18:12,48,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 18:12,48,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 18:12,48,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 18:12,48,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 18:12,48,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 18:12,168,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 18:12,168,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 18:12,168,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 18:12,168,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 18:12,168,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 18:12,168,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 18:12,168,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 18:12,48,2026-12-09 19:00,Wed 7 PM,X-Golf Methuen,Private Bay,open
-2026-12-09 18:12,168,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,Private Bay,open
 2026-12-09 18:12,48,2026-12-09 19:00,Wed 7 PM,Paradise Family Golf,Simulator Suite 1,open
 2026-12-09 18:12,48,2026-12-09 19:00,Wed 7 PM,Paradise Family Golf,Simulator Suite 2,booked
 2026-12-09 18:12,48,2026-12-09 19:00,Wed 7 PM,Paradise Family Golf,Simulator Suite 3,booked
@@ -699,14 +523,6 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-09 19:39,81,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),open
 2026-12-09 19:39,81,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 6,open
 2026-12-09 19:39,81,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 7,open
-2026-12-09 19:39,81,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 19:39,81,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 19:39,81,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 19:39,81,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 19:39,81,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 19:39,81,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 19:39,81,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 19:39,81,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,Private Bay,open
 2026-12-09 19:39,81,2026-12-09 21:00,Wed 9 PM,Paradise Family Golf,Simulator Suite 1,booked
 2026-12-09 19:39,81,2026-12-09 21:00,Wed 9 PM,Paradise Family Golf,Simulator Suite 2,booked
 2026-12-09 19:39,81,2026-12-09 21:00,Wed 9 PM,Paradise Family Golf,Simulator Suite 3,booked
@@ -733,14 +549,6 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-09 20:37,23,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),open
 2026-12-09 20:37,23,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 6,open
 2026-12-09 20:37,23,2026-12-09 21:00,Wed 9 PM,Fairways On High,Sim 7,open
-2026-12-09 20:37,23,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 1,open
-2026-12-09 20:37,23,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-09 20:37,23,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 3,open
-2026-12-09 20:37,23,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 4,open
-2026-12-09 20:37,23,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 5,open
-2026-12-09 20:37,23,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 6,open
-2026-12-09 20:37,23,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,BAY 7,open
-2026-12-09 20:37,23,2026-12-09 21:00,Wed 9 PM,X-Golf Methuen,Private Bay,open
 2026-12-09 20:37,23,2026-12-09 21:00,Wed 9 PM,Paradise Family Golf,Simulator Suite 1,booked
 2026-12-09 20:37,23,2026-12-09 21:00,Wed 9 PM,Paradise Family Golf,Simulator Suite 2,booked
 2026-12-09 20:37,23,2026-12-09 21:00,Wed 9 PM,Paradise Family Golf,Simulator Suite 3,booked
@@ -809,62 +617,6 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-10 08:44,736,2026-12-10 21:00,Thu 9 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),open
 2026-12-10 08:44,736,2026-12-10 21:00,Thu 9 PM,Fairways On High,Sim 6,open
 2026-12-10 08:44,736,2026-12-10 21:00,Thu 9 PM,Fairways On High,Sim 7,open
-2026-12-10 08:44,16,2026-12-10 09:00,Thu 9 AM,X-Golf Methuen,BAY 1,closed
-2026-12-10 08:44,16,2026-12-10 09:00,Thu 9 AM,X-Golf Methuen,BAY 2 - RH Only,closed
-2026-12-10 08:44,16,2026-12-10 09:00,Thu 9 AM,X-Golf Methuen,BAY 3,closed
-2026-12-10 08:44,16,2026-12-10 09:00,Thu 9 AM,X-Golf Methuen,BAY 4,closed
-2026-12-10 08:44,16,2026-12-10 09:00,Thu 9 AM,X-Golf Methuen,BAY 5,closed
-2026-12-10 08:44,16,2026-12-10 09:00,Thu 9 AM,X-Golf Methuen,BAY 6,closed
-2026-12-10 08:44,16,2026-12-10 09:00,Thu 9 AM,X-Golf Methuen,BAY 7,closed
-2026-12-10 08:44,136,2026-12-10 11:00,Thu 11 AM,X-Golf Methuen,BAY 1,closed
-2026-12-10 08:44,136,2026-12-10 11:00,Thu 11 AM,X-Golf Methuen,BAY 2 - RH Only,closed
-2026-12-10 08:44,136,2026-12-10 11:00,Thu 11 AM,X-Golf Methuen,BAY 3,closed
-2026-12-10 08:44,136,2026-12-10 11:00,Thu 11 AM,X-Golf Methuen,BAY 4,closed
-2026-12-10 08:44,136,2026-12-10 11:00,Thu 11 AM,X-Golf Methuen,BAY 5,closed
-2026-12-10 08:44,136,2026-12-10 11:00,Thu 11 AM,X-Golf Methuen,BAY 6,closed
-2026-12-10 08:44,136,2026-12-10 11:00,Thu 11 AM,X-Golf Methuen,BAY 7,closed
-2026-12-10 08:44,256,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 1,open
-2026-12-10 08:44,256,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-10 08:44,256,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 3,open
-2026-12-10 08:44,256,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 4,open
-2026-12-10 08:44,256,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 5,open
-2026-12-10 08:44,256,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 6,open
-2026-12-10 08:44,256,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 7,open
-2026-12-10 08:44,376,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 1,open
-2026-12-10 08:44,376,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-10 08:44,376,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 3,open
-2026-12-10 08:44,376,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 4,open
-2026-12-10 08:44,376,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 5,open
-2026-12-10 08:44,376,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 6,open
-2026-12-10 08:44,376,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 7,open
-2026-12-10 08:44,496,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 1,open
-2026-12-10 08:44,496,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-10 08:44,496,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 3,open
-2026-12-10 08:44,496,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 4,open
-2026-12-10 08:44,496,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 5,open
-2026-12-10 08:44,496,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 6,open
-2026-12-10 08:44,496,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 7,open
-2026-12-10 08:44,616,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 1,open
-2026-12-10 08:44,616,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-10 08:44,616,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 3,open
-2026-12-10 08:44,616,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 4,open
-2026-12-10 08:44,616,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 5,open
-2026-12-10 08:44,616,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 6,open
-2026-12-10 08:44,616,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 7,open
-2026-12-10 08:44,736,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 1,open
-2026-12-10 08:44,736,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-10 08:44,736,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 3,open
-2026-12-10 08:44,736,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 4,open
-2026-12-10 08:44,736,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 5,open
-2026-12-10 08:44,736,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 6,open
-2026-12-10 08:44,736,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 7,open
-2026-12-10 08:44,16,2026-12-10 09:00,Thu 9 AM,X-Golf Methuen,Private Bay,closed
-2026-12-10 08:44,136,2026-12-10 11:00,Thu 11 AM,X-Golf Methuen,Private Bay,closed
-2026-12-10 08:44,256,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,Private Bay,open
-2026-12-10 08:44,376,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,Private Bay,open
-2026-12-10 08:44,496,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,Private Bay,open
-2026-12-10 08:44,616,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,Private Bay,open
-2026-12-10 08:44,736,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,Private Bay,open
 2026-12-10 08:44,16,2026-12-10 09:00,Thu 9 AM,Paradise Family Golf,Simulator Suite 1,open
 2026-12-10 08:44,16,2026-12-10 09:00,Thu 9 AM,Paradise Family Golf,Simulator Suite 2,open
 2026-12-10 08:44,16,2026-12-10 09:00,Thu 9 AM,Paradise Family Golf,Simulator Suite 3,open
@@ -1040,54 +792,6 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-10 10:43,617,2026-12-10 21:00,Thu 9 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),open
 2026-12-10 10:43,617,2026-12-10 21:00,Thu 9 PM,Fairways On High,Sim 6,open
 2026-12-10 10:43,617,2026-12-10 21:00,Thu 9 PM,Fairways On High,Sim 7,open
-2026-12-10 10:43,17,2026-12-10 11:00,Thu 11 AM,X-Golf Methuen,BAY 1,closed
-2026-12-10 10:43,17,2026-12-10 11:00,Thu 11 AM,X-Golf Methuen,BAY 2 - RH Only,closed
-2026-12-10 10:43,17,2026-12-10 11:00,Thu 11 AM,X-Golf Methuen,BAY 3,closed
-2026-12-10 10:43,17,2026-12-10 11:00,Thu 11 AM,X-Golf Methuen,BAY 4,closed
-2026-12-10 10:43,17,2026-12-10 11:00,Thu 11 AM,X-Golf Methuen,BAY 5,closed
-2026-12-10 10:43,17,2026-12-10 11:00,Thu 11 AM,X-Golf Methuen,BAY 6,closed
-2026-12-10 10:43,17,2026-12-10 11:00,Thu 11 AM,X-Golf Methuen,BAY 7,closed
-2026-12-10 10:43,137,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 1,open
-2026-12-10 10:43,137,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-10 10:43,137,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 3,open
-2026-12-10 10:43,137,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 4,open
-2026-12-10 10:43,137,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 5,open
-2026-12-10 10:43,137,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 6,open
-2026-12-10 10:43,137,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 7,open
-2026-12-10 10:43,257,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 1,open
-2026-12-10 10:43,257,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-10 10:43,257,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 3,open
-2026-12-10 10:43,257,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 4,open
-2026-12-10 10:43,257,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 5,open
-2026-12-10 10:43,257,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 6,open
-2026-12-10 10:43,257,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 7,open
-2026-12-10 10:43,377,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 1,open
-2026-12-10 10:43,377,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-10 10:43,377,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 3,open
-2026-12-10 10:43,377,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 4,open
-2026-12-10 10:43,377,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 5,open
-2026-12-10 10:43,377,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 6,open
-2026-12-10 10:43,377,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 7,open
-2026-12-10 10:43,497,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 1,open
-2026-12-10 10:43,497,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-10 10:43,497,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 3,open
-2026-12-10 10:43,497,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 4,open
-2026-12-10 10:43,497,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 5,open
-2026-12-10 10:43,497,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 6,open
-2026-12-10 10:43,497,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 7,open
-2026-12-10 10:43,617,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 1,open
-2026-12-10 10:43,617,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-10 10:43,617,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 3,open
-2026-12-10 10:43,617,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 4,open
-2026-12-10 10:43,617,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 5,open
-2026-12-10 10:43,617,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 6,open
-2026-12-10 10:43,617,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 7,open
-2026-12-10 10:43,17,2026-12-10 11:00,Thu 11 AM,X-Golf Methuen,Private Bay,closed
-2026-12-10 10:43,137,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,Private Bay,open
-2026-12-10 10:43,257,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,Private Bay,open
-2026-12-10 10:43,377,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,Private Bay,open
-2026-12-10 10:43,497,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,Private Bay,open
-2026-12-10 10:43,617,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,Private Bay,open
 2026-12-10 10:43,17,2026-12-10 11:00,Thu 11 AM,Paradise Family Golf,Simulator Suite 1,open
 2026-12-10 10:43,17,2026-12-10 11:00,Thu 11 AM,Paradise Family Golf,Simulator Suite 2,open
 2026-12-10 10:43,17,2026-12-10 11:00,Thu 11 AM,Paradise Family Golf,Simulator Suite 3,open
@@ -1237,46 +941,6 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-10 12:33,507,2026-12-10 21:00,Thu 9 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),open
 2026-12-10 12:33,507,2026-12-10 21:00,Thu 9 PM,Fairways On High,Sim 6,open
 2026-12-10 12:33,507,2026-12-10 21:00,Thu 9 PM,Fairways On High,Sim 7,open
-2026-12-10 12:33,27,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 1,open
-2026-12-10 12:33,27,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-10 12:33,27,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 3,open
-2026-12-10 12:33,27,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 4,open
-2026-12-10 12:33,27,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 5,open
-2026-12-10 12:33,27,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 6,open
-2026-12-10 12:33,27,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,BAY 7,open
-2026-12-10 12:33,147,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 1,open
-2026-12-10 12:33,147,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-10 12:33,147,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 3,open
-2026-12-10 12:33,147,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 4,open
-2026-12-10 12:33,147,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 5,open
-2026-12-10 12:33,147,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 6,open
-2026-12-10 12:33,147,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 7,open
-2026-12-10 12:33,267,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 1,open
-2026-12-10 12:33,267,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-10 12:33,267,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 3,open
-2026-12-10 12:33,267,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 4,open
-2026-12-10 12:33,267,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 5,open
-2026-12-10 12:33,267,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 6,open
-2026-12-10 12:33,267,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 7,open
-2026-12-10 12:33,387,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 1,open
-2026-12-10 12:33,387,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-10 12:33,387,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 3,open
-2026-12-10 12:33,387,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 4,open
-2026-12-10 12:33,387,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 5,open
-2026-12-10 12:33,387,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 6,open
-2026-12-10 12:33,387,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 7,open
-2026-12-10 12:33,507,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 1,open
-2026-12-10 12:33,507,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-10 12:33,507,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 3,open
-2026-12-10 12:33,507,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 4,open
-2026-12-10 12:33,507,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 5,open
-2026-12-10 12:33,507,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 6,open
-2026-12-10 12:33,507,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 7,open
-2026-12-10 12:33,27,2026-12-10 13:00,Thu 1 PM,X-Golf Methuen,Private Bay,open
-2026-12-10 12:33,147,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,Private Bay,open
-2026-12-10 12:33,267,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,Private Bay,open
-2026-12-10 12:33,387,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,Private Bay,open
-2026-12-10 12:33,507,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,Private Bay,open
 2026-12-10 12:33,27,2026-12-10 13:00,Thu 1 PM,Paradise Family Golf,Simulator Suite 1,open
 2026-12-10 12:33,27,2026-12-10 13:00,Thu 1 PM,Paradise Family Golf,Simulator Suite 2,open
 2026-12-10 12:33,27,2026-12-10 13:00,Thu 1 PM,Paradise Family Golf,Simulator Suite 3,open
@@ -1400,38 +1064,6 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-10 13:54,426,2026-12-10 21:00,Thu 9 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),open
 2026-12-10 13:54,426,2026-12-10 21:00,Thu 9 PM,Fairways On High,Sim 6,open
 2026-12-10 13:54,426,2026-12-10 21:00,Thu 9 PM,Fairways On High,Sim 7,open
-2026-12-10 13:54,66,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 1,open
-2026-12-10 13:54,66,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-10 13:54,66,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 3,open
-2026-12-10 13:54,66,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 4,open
-2026-12-10 13:54,66,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 5,open
-2026-12-10 13:54,66,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 6,open
-2026-12-10 13:54,66,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,BAY 7,open
-2026-12-10 13:54,186,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 1,open
-2026-12-10 13:54,186,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-10 13:54,186,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 3,open
-2026-12-10 13:54,186,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 4,open
-2026-12-10 13:54,186,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 5,open
-2026-12-10 13:54,186,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 6,open
-2026-12-10 13:54,186,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,BAY 7,open
-2026-12-10 13:54,306,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 1,open
-2026-12-10 13:54,306,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-10 13:54,306,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 3,open
-2026-12-10 13:54,306,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 4,open
-2026-12-10 13:54,306,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 5,open
-2026-12-10 13:54,306,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 6,open
-2026-12-10 13:54,306,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,BAY 7,open
-2026-12-10 13:54,426,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 1,open
-2026-12-10 13:54,426,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 2 - RH Only,open
-2026-12-10 13:54,426,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 3,open
-2026-12-10 13:54,426,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 4,open
-2026-12-10 13:54,426,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 5,open
-2026-12-10 13:54,426,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 6,open
-2026-12-10 13:54,426,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,BAY 7,open
-2026-12-10 13:54,66,2026-12-10 15:00,Thu 3 PM,X-Golf Methuen,Private Bay,open
-2026-12-10 13:54,186,2026-12-10 17:00,Thu 5 PM,X-Golf Methuen,Private Bay,open
-2026-12-10 13:54,306,2026-12-10 19:00,Thu 7 PM,X-Golf Methuen,Private Bay,open
-2026-12-10 13:54,426,2026-12-10 21:00,Thu 9 PM,X-Golf Methuen,Private Bay,open
 2026-12-10 13:54,66,2026-12-10 15:00,Thu 3 PM,Paradise Family Golf,Simulator Suite 1,open
 2026-12-10 13:54,66,2026-12-10 15:00,Thu 3 PM,Paradise Family Golf,Simulator Suite 2,open
 2026-12-10 13:54,66,2026-12-10 15:00,Thu 3 PM,Paradise Family Golf,Simulator Suite 3,open

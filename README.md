@@ -10,7 +10,7 @@ starts a run late.
 | Venue | Bays tracked | Source |
 |---|---|---|
 | Fairways On High, North Andover | 7 sims, per bay | uSchedule |
-| X-Golf Methuen | 7 sims + private room, per bay | uSchedule |
+| X-Golf Methuen | 7 sims + private bay, per bay | Acuity (xgolfmethuen.as.me); tracked from Dec 10 afternoon, earlier rows came from an old calendar and were removed |
 | Paradise Family Golf, Middleton | 4 sim suites + 2 pavilions (pavilions show "closed" in winter), per bay | uSchedule |
 | Matchplay, Andover | 7 bays + private suite, per bay | yourgolfbooking.com public bookings feed |
 | Back Nine, Southborough (24/7 self-serve) | 4 public bays, per bay | Back Nine's public bookings feed |

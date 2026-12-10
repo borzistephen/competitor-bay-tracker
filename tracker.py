@@ -10,7 +10,8 @@ not offered either, the venue is "closed" at that time and left out. Seasonal
 bays in CLOSED_BAYS (Paradise's outdoor pavilions) are also "closed".
 
 Venues and sources:
-  - uSchedule (per-bay picker): Fairways On High, X-Golf Methuen, Paradise Family Golf
+  - uSchedule (per-bay picker): Fairways On High, Paradise Family Golf
+  - Acuity Scheduling (per-bay calendars): X-Golf Methuen
   - uSchedule (no per-bay picker, so only "full" or "space"): The Clubhouse Middleton
   - yourgolfbooking.com public bookings feed: Matchplay Andover
   - Back Nine Golf public availability feed: Back Nine Southborough (24/7 self-serve)
@@ -62,7 +63,6 @@ LOOKAHEAD_MIN = 16 * 60
 # uSchedule alias -> (venue name, list of (service_id or None for the default, label))
 VENUES = {
     "fairwaysonhigh": ("Fairways On High", [(None, "Sim")]),
-    "xgolfmethuen": ("X-Golf Methuen", [("36690", "Sim"), ("36729", "Private Room")]),
     "paradisefamilygolf": ("Paradise Family Golf", [(None, "Sim")]),
     "theclubhousege": ("The Clubhouse Middleton", [("23090", "Any bay")]),
 }
@@ -74,6 +74,16 @@ YGB_API = "https://api.yourgolfbooking.com/venue"
 # Back Nine Golf franchise slug -> venue name (public per-bay bookings feed)
 B9_VENUES = {
     "southborough-ma": "Back Nine Southborough",
+}
+# Acuity Scheduling (*.as.me): venue -> (owner id, [(appointment type id, {calendar id: bay name})]).
+# X-Golf Methuen's live calendar; its old uSchedule page still lists every bay as free.
+ACUITY_VENUES = {
+    "X-Golf Methuen": ("xgolfmethuen", "0126eb1b", [
+        ("95403355", {"14290213": "Bay 1", "14304299": "Bay 2 - RH Only", "14307461": "Bay 3",
+                      "14307465": "Bay 4", "14307472": "Bay 5", "14307477": "Bay 6",
+                      "14307483": "Bay 7"}),
+        ("95801757", {"14300899": "Private Bay"}),
+    ]),
 }
 ANY_BAY = "Any bay"
 # Bays that are seasonal and never bookable in winter: logged as "closed" and left out.
@@ -246,6 +256,38 @@ def b9_check(slug, slots):
     return out
 
 
+def acuity_check(sub, owner, services, slots):
+    """Acuity: per-bay calendars list the 1-hour start times still bookable."""
+    s = requests.Session()
+    s.headers["User-Agent"] = "Mozilla/5.0 (bay-occupancy-study)"
+    s.headers["Accept"] = "application/json"
+
+    def times(type_id, cal, date):
+        r = s.get(f"https://{sub}.as.me/api/scheduling/v1/availability/times",
+                  params={"owner": owner, "appointmentTypeId": type_id, "calendarId": cal,
+                          "startDate": date.isoformat(), "maxDays": 1,
+                          "timezone": "America/New_York"}, timeout=30)
+        r.raise_for_status()
+        time.sleep(0.3)
+        return {t["time"][:16] for t in (r.json().get(date.isoformat()) or [])}
+
+    date = slots[0].date()
+    avail = {name: times(tid, cal, date) for tid, cals in services for cal, name in cals.items()}
+    later = None
+    out = {}
+    for slot in slots:
+        key = slot.strftime("%Y-%m-%dT%H:%M")
+        res = {name: ("open" if key in t else "booked") for name, t in avail.items()}
+        if not any(v == "open" for v in res.values()):
+            if later is None:
+                d7 = date + dt.timedelta(days=7)
+                later = set().union(*(times(tid, cal, d7) for tid, cals in services for cal in cals))
+            if (slot + dt.timedelta(days=7)).strftime("%Y-%m-%dT%H:%M") not in later:
+                res = {k: "closed" for k in res}
+        out[slot] = res
+    return out
+
+
 def run(slots, now):
     rows = []
 
@@ -278,6 +320,15 @@ def run(slots, now):
                 for slot, res in result.items():
                     for bay, status in res.items():
                         add(slot, labels[slot], venue_name, bay or svc_label, status)
+        for venue_name, (sub, owner, services) in ACUITY_VENUES.items():
+            try:
+                result = acuity_check(sub, owner, services, day_slots)
+            except Exception as e:
+                print(f"ERROR {venue_name}: {e}", file=sys.stderr)
+                result = {sl: {"Bays": f"error: {e.__class__.__name__}"} for sl in day_slots}
+            for slot, res in result.items():
+                for bay, status in res.items():
+                    add(slot, labels[slot], venue_name, bay, status)
         for slug, venue_name in B9_VENUES.items():
             try:
                 result = b9_check(slug, day_slots)
