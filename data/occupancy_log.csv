@@ -50,28 +50,6 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-08 18:04,56,2026-12-08 19:00,Tue 7 PM,Matchplay Andover,Bay 6,booked
 2026-12-08 18:04,56,2026-12-08 19:00,Tue 7 PM,Matchplay Andover,Bay 7,booked
 2026-12-08 18:04,56,2026-12-08 19:00,Tue 7 PM,Matchplay Andover,Private Suite,booked
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Fairways On High,Sim 1,booked
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Fairways On High,Sim 2,open
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Fairways On High,Sim 3 ( 18 + Back Bar Area ),open
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Fairways On High,Sim 4 ( 18 + Back Bar Area ),open
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),open
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Fairways On High,Sim 6,booked
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Fairways On High,Sim 7,booked
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Paradise Family Golf,Simulator Suite 1,booked
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Paradise Family Golf,Simulator Suite 2,open
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Paradise Family Golf,Simulator Suite 3,open
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Paradise Family Golf,Simulator Studio Suite 4,booked
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Paradise Family Golf,Pavillion 1,closed
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Paradise Family Golf,Pavillion 2,closed
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,The Clubhouse Middleton,Any bay,space
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Matchplay Andover,Bay 1,booked
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Matchplay Andover,Bay 2,booked
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Matchplay Andover,Bay 3,booked
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Matchplay Andover,Bay 4,booked
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Matchplay Andover,Bay 5,open
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Matchplay Andover,Bay 6,open
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Matchplay Andover,Bay 7,open
-2026-12-08 22:07,8453,2026-12-14 19:00,Mon 7 PM,Matchplay Andover,Private Suite,open
 2026-12-09 11:12,108,2026-12-09 13:00,Wed 1 PM,Fairways On High,Sim 1,closed
 2026-12-09 11:12,108,2026-12-09 13:00,Wed 1 PM,Fairways On High,Sim 2,closed
 2026-12-09 11:12,108,2026-12-09 13:00,Wed 1 PM,Fairways On High,Sim 3 ( 18 + Back Bar Area ),closed
