@@ -1,14 +1,15 @@
 name: Track competitor bay occupancy
 
 # Times are UTC. The study (Dec 8 2026 - Jan 16 2027) is all Eastern Standard
-# Time (UTC-5), so 7 PM ET = 00:00 UTC. The summary uses the last check before each slot.
+# Time (UTC-5), so 7 PM ET = 00:00 UTC.
 on:
   schedule:
-    # Twice an hour from 7:07 AM to 8:37 PM ET. Each run checks every slot still
-    # ahead today (9 AM to 9 PM, every two hours), so a late or skipped run
-    # (GitHub delays scheduled runs at busy times) loses no slot.
-    - cron: "7,37 12-23 * * *"     # 7:07 AM - 6:37 PM ET
-    - cron: "7,37 0,1 * * *"       # 7:07 PM - 8:37 PM ET
+    # Four tries in the 16 minutes before each slot (9 AM to 9 PM ET, every two
+    # hours): at :44, :48, :52 and :56 of the hour before. Each run reads only the
+    # slot about to start; the last reading before the start is the final one.
+    # GitHub sometimes delays or drops scheduled runs, so the extra tries are backups.
+    - cron: "44,48,52,56 13,15,17,19,21,23 * * *"   # before 9 AM - 7 PM ET
+    - cron: "44,48,52,56 1 * * *"                   # before 9 PM ET
   workflow_dispatch:
     inputs:
       target:

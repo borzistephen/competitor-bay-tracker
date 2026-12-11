@@ -58,7 +58,10 @@ def _hour_label(h):
 TARGETS = [(d, dt.time(h, 0), f"{DAYS[d]} {_hour_label(h)}") for d in range(7) for h in HOURS]
 # Each run checks every slot still ahead today, so a late or skipped GitHub run
 # only costs freshness, not data: the summary uses the last check before a slot.
-LOOKAHEAD_MIN = 16 * 60
+# Only read a slot in the last minutes before it starts, so last-minute bookings count.
+# Runs are scheduled 16, 12, 8 and 4 minutes before each slot; the latest reading wins.
+LOOKAHEAD_MIN = 20
+MIN_LEAD_MIN = 1  # a run that starts later than this (GitHub delays) skips the slot
 
 # uSchedule alias -> (venue name, list of (service_id or None for the default, label))
 VENUES = {
@@ -219,7 +222,7 @@ def due_slots(now):
                 continue
             slot = dt.datetime.combine(d, t, ET)
             mins = (slot - now).total_seconds() / 60
-            if 0 < mins <= LOOKAHEAD_MIN:
+            if MIN_LEAD_MIN <= mins <= LOOKAHEAD_MIN:
                 found.append((slot, label))
     return found
 
