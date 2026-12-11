@@ -2228,3 +2228,139 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-11 12:00,540,2026-12-11 21:00,Fri 9 PM,Matchplay Andover,Bay 6,open
 2026-12-11 12:00,540,2026-12-11 21:00,Fri 9 PM,Matchplay Andover,Bay 7,open
 2026-12-11 12:00,540,2026-12-11 21:00,Fri 9 PM,Matchplay Andover,Private Suite,open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Fairways On High,Sim 1,open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Fairways On High,Sim 2,open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Fairways On High,Sim 3 ( 18 + Back Bar Area ),open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Fairways On High,Sim 4 ( 18 + Back Bar Area ),open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Fairways On High,Sim 6,open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Fairways On High,Sim 7,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Fairways On High,Sim 1,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Fairways On High,Sim 2,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Fairways On High,Sim 3 ( 18 + Back Bar Area ),open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Fairways On High,Sim 4 ( 18 + Back Bar Area ),open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Fairways On High,Sim 6,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Fairways On High,Sim 7,open
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Fairways On High,Sim 1,open
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Fairways On High,Sim 2,open
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Fairways On High,Sim 3 ( 18 + Back Bar Area ),open
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Fairways On High,Sim 4 ( 18 + Back Bar Area ),open
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),open
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Fairways On High,Sim 6,open
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Fairways On High,Sim 7,open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Fairways On High,Sim 1,open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Fairways On High,Sim 2,open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Fairways On High,Sim 3 ( 18 + Back Bar Area ),open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Fairways On High,Sim 4 ( 18 + Back Bar Area ),open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Fairways On High,Sim 6,open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Fairways On High,Sim 7,open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Paradise Family Golf,Simulator Suite 1,booked
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Paradise Family Golf,Simulator Suite 2,open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Paradise Family Golf,Simulator Suite 3,open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Paradise Family Golf,Simulator Studio Suite 4,booked
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Paradise Family Golf,Pavillion 1,closed
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Paradise Family Golf,Pavillion 2,closed
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Paradise Family Golf,Simulator Suite 1,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Paradise Family Golf,Simulator Suite 2,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Paradise Family Golf,Simulator Suite 3,booked
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Paradise Family Golf,Simulator Studio Suite 4,booked
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Paradise Family Golf,Pavillion 1,closed
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Paradise Family Golf,Pavillion 2,closed
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Paradise Family Golf,Simulator Suite 1,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Paradise Family Golf,Simulator Suite 2,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Paradise Family Golf,Simulator Suite 3,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Paradise Family Golf,Simulator Studio Suite 4,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Paradise Family Golf,Pavillion 1,closed
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Paradise Family Golf,Pavillion 2,closed
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Paradise Family Golf,Simulator Suite 1,booked
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Paradise Family Golf,Simulator Suite 2,open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Paradise Family Golf,Simulator Suite 3,booked
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Paradise Family Golf,Simulator Studio Suite 4,open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Paradise Family Golf,Pavillion 1,closed
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Paradise Family Golf,Pavillion 2,closed
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,The Clubhouse Middleton,Any bay,space
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,The Clubhouse Middleton,Any bay,space
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,The Clubhouse Middleton,Any bay,space
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,The Clubhouse Middleton,Any bay,space
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,X-Golf Methuen,Bay 1,booked
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,X-Golf Methuen,Bay 2 - RH Only,open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,X-Golf Methuen,Bay 3,booked
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,X-Golf Methuen,Bay 4,open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,X-Golf Methuen,Bay 5,open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,X-Golf Methuen,Bay 6,open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,X-Golf Methuen,Bay 7,open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,X-Golf Methuen,Private Bay,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,X-Golf Methuen,Bay 1,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,X-Golf Methuen,Bay 2 - RH Only,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,X-Golf Methuen,Bay 3,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,X-Golf Methuen,Bay 4,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,X-Golf Methuen,Bay 5,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,X-Golf Methuen,Bay 6,booked
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,X-Golf Methuen,Bay 7,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,X-Golf Methuen,Private Bay,open
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,X-Golf Methuen,Bay 1,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,X-Golf Methuen,Bay 2 - RH Only,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,X-Golf Methuen,Bay 3,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,X-Golf Methuen,Bay 4,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,X-Golf Methuen,Bay 5,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,X-Golf Methuen,Bay 6,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,X-Golf Methuen,Bay 7,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,X-Golf Methuen,Private Bay,booked
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,X-Golf Methuen,Bay 1,open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,X-Golf Methuen,Bay 2 - RH Only,open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,X-Golf Methuen,Bay 3,open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,X-Golf Methuen,Bay 4,open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,X-Golf Methuen,Bay 5,open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,X-Golf Methuen,Bay 6,open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,X-Golf Methuen,Bay 7,booked
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,X-Golf Methuen,Private Bay,booked
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Back Nine Southborough,B2 - Sponsored by DSC Auto,booked
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Back Nine Southborough,B3,booked
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Back Nine Southborough,B4,booked
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Back Nine Southborough,B5,booked
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Back Nine Southborough,B2 - Sponsored by DSC Auto,booked
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Back Nine Southborough,B3,booked
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Back Nine Southborough,B4,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Back Nine Southborough,B5,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Back Nine Southborough,B2 - Sponsored by DSC Auto,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Back Nine Southborough,B3,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Back Nine Southborough,B4,open
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Back Nine Southborough,B5,booked
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Back Nine Southborough,B2 - Sponsored by DSC Auto,open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Back Nine Southborough,B3,booked
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Back Nine Southborough,B4,open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Back Nine Southborough,B5,open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Matchplay Andover,Bay 1,open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Matchplay Andover,Bay 2,open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Matchplay Andover,Bay 3,open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Matchplay Andover,Bay 4,booked
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Matchplay Andover,Bay 5,open
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Matchplay Andover,Bay 6,booked
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Matchplay Andover,Bay 7,booked
+2026-12-11 13:24,96,2026-12-11 15:00,Fri 3 PM,Matchplay Andover,Private Suite,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Matchplay Andover,Bay 1,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Matchplay Andover,Bay 2,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Matchplay Andover,Bay 3,booked
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Matchplay Andover,Bay 4,booked
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Matchplay Andover,Bay 5,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Matchplay Andover,Bay 6,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Matchplay Andover,Bay 7,open
+2026-12-11 13:24,216,2026-12-11 17:00,Fri 5 PM,Matchplay Andover,Private Suite,open
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Matchplay Andover,Bay 1,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Matchplay Andover,Bay 2,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Matchplay Andover,Bay 3,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Matchplay Andover,Bay 4,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Matchplay Andover,Bay 5,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Matchplay Andover,Bay 6,booked
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Matchplay Andover,Bay 7,open
+2026-12-11 13:24,336,2026-12-11 19:00,Fri 7 PM,Matchplay Andover,Private Suite,booked
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Matchplay Andover,Bay 1,booked
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Matchplay Andover,Bay 2,open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Matchplay Andover,Bay 3,open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Matchplay Andover,Bay 4,open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Matchplay Andover,Bay 5,booked
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Matchplay Andover,Bay 6,open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Matchplay Andover,Bay 7,open
+2026-12-11 13:24,456,2026-12-11 21:00,Fri 9 PM,Matchplay Andover,Private Suite,open
