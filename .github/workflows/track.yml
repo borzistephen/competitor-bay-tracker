@@ -2,33 +2,37 @@ name: Track competitor bay occupancy
 
 # Times are UTC. The study (Dec 8 2026 - Jan 16 2027) is all Eastern Standard
 # Time (UTC-5), so 7 PM ET = 00:00 UTC.
+#
+# "Waiter" runs stay up for hours and read each slot (9 AM to 9 PM ET, every two
+# hours) 4 minutes before it starts, so last-minute bookings count. GitHub often
+# starts scheduled runs late or skips them, so each part of the day has two
+# waiters started an hour apart; both read the same slots (4 and 3 minutes before)
+# and the later reading wins. The repo is public, so these minutes are free.
 on:
   schedule:
-    # Four tries in the 16 minutes before each slot (9 AM to 9 PM ET, every two
-    # hours): at :44, :48, :52 and :56 of the hour before. Each run reads only the
-    # slot about to start; the last reading before the start is the final one.
-    # GitHub sometimes delays or drops scheduled runs, so the extra tries are backups.
-    - cron: "44,48,52,56 13,15,17,19,21,23 * * *"   # before 9 AM - 7 PM ET
-    - cron: "44,48,52,56 1 * * *"                   # before 9 PM ET
+    - cron: "30 11 * * *"   # 6:30 AM ET: covers 9 AM, 11 AM, 1 PM
+    - cron: "30 12 * * *"   # 7:30 AM ET: same, backup
+    - cron: "30 16 * * *"   # 11:30 AM ET: covers 1 PM, 3 PM, 5 PM
+    - cron: "30 17 * * *"   # 12:30 PM ET: same, backup
+    - cron: "15 20 * * *"   # 3:15 PM ET: covers 5 PM, 7 PM, 9 PM
+    - cron: "15 21 * * *"   # 4:15 PM ET: same, backup
   workflow_dispatch:
     inputs:
       target:
-        description: 'Optional slot to check now, e.g. "2026-12-08 19:00" (Eastern)'
+        description: 'Optional slot to check now, e.g. "2026-12-08 19:00" (Eastern). Empty = wait and read the coming slots.'
         required: false
 
 permissions:
   contents: write
 
-concurrency:
-  group: tracker
-  cancel-in-progress: false
-
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -37,10 +41,18 @@ jobs:
         env:
           TARGET: ${{ github.event.inputs.target }}
         run: |
-          if [ -n "$TARGET" ]; then python tracker.py --target "$TARGET"; else python tracker.py; fi
-      - name: Save log
-        run: |
           git config user.name "bay-tracker"
           git config user.email "bay-tracker@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet || (git commit -m "Log bay occupancy $(date -u +%FT%RZ)" && git push)
+          git config merge.ours.driver true
+          if [ -n "$TARGET" ]; then
+            python tracker.py --target "$TARGET"
+            git add data
+            git diff --cached --quiet || (git commit -m "Log bay occupancy $(date -u +%FT%RZ)" && git pull --rebase -X theirs origin main && git push origin HEAD:main)
+          else
+            # Backup waiters read a minute later than the first ones, so the later reading wins.
+            case "${{ github.event.schedule }}" in
+              "30 12 * * *"|"30 17 * * *"|"15 21 * * *") LEAD=3 ;;
+              *) LEAD=4 ;;
+            esac
+            python tracker.py --wait-hours 5.5 --lead $LEAD
+          fi

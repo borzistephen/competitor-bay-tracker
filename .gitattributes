@@ -1,0 +1,2 @@
+data/occupancy_log.csv merge=union
+data/summary.md merge=ours

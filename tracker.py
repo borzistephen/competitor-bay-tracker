@@ -24,6 +24,7 @@ data/summary.md from the latest snapshot of each slot.
     python tracker.py --target "2026-12-08 19:00"   # check a specific slot now
 """
 import argparse
+import subprocess
 import csv
 import datetime as dt
 import os
@@ -375,10 +376,12 @@ def rebuild_summary():
         if k not in latest or r["checked_at_et"] > latest[k]:
             latest[k] = r["checked_at_et"]
     table = {}
+    seen = set()  # two runs can read the same slot in the same minute
     for r in rows:
         k = (r["slot"], r["venue"])
-        if r["checked_at_et"] != latest[k]:
+        if r["checked_at_et"] != latest[k] or (k, r["bay"]) in seen:
             continue
+        seen.add((k, r["bay"]))
         t = table.setdefault(k, {"label": r["slot_label"], "booked": 0, "total": 0,
                                  "errors": 0, "closed": 0, "flag": None,
                                  "mins": r["minutes_before"]})
@@ -435,10 +438,69 @@ def rebuild_summary():
         f.write("\n".join(lines) + "\n")
 
 
+READ_LEAD_MIN = 4  # waiter mode reads each slot this many minutes before it starts
+
+
+def git_save():
+    """Commit and push data/ (waiter mode runs for hours, so it saves after every slot)."""
+    sh = lambda *c: subprocess.run(c, check=False, capture_output=True, text=True)
+    sh("git", "add", "data")
+    if sh("git", "diff", "--cached", "--quiet").returncode == 0:
+        return
+    sh("git", "commit", "-m", f"Log bay occupancy {dt.datetime.now(dt.timezone.utc):%Y-%m-%dT%H:%MZ}")
+    for attempt in range(5):
+        if sh("git", "pull", "--rebase", "origin", "main").returncode != 0:
+            sh("git", "rebase", "--abort")
+            sh("git", "reset", "--hard", "origin/main")
+            print("WARNING: rebase failed; reading dropped", file=sys.stderr)
+            return
+        if sh("git", "push", "origin", "HEAD:main").returncode == 0:
+            return
+        time.sleep(5 * (attempt + 1))
+    print("WARNING: could not push", file=sys.stderr)
+
+
+def wait_mode(hours, lead):
+    """Stay up for `hours`, reading each of today's slots `lead` minutes before it starts."""
+    start = dt.datetime.now(ET)
+    d = start.date()
+    if not (START_DATE <= d <= END_DATE):
+        print("Outside the study dates.")
+        return
+    todo = []
+    for wd, t, label in TARGETS:
+        if d.weekday() != wd:
+            continue
+        slot = dt.datetime.combine(d, t, ET)
+        read_at = slot - dt.timedelta(minutes=lead)
+        if start < slot - dt.timedelta(minutes=MIN_LEAD_MIN) and read_at <= start + dt.timedelta(hours=hours):
+            todo.append((read_at, slot, label))
+    for read_at, slot, label in sorted(todo):
+        wait = (read_at - dt.datetime.now(ET)).total_seconds()
+        if wait > 0:
+            print(f"Waiting {wait / 60:.0f} min to read {label}", flush=True)
+            time.sleep(wait)
+        now = dt.datetime.now(ET).replace(second=0, microsecond=0)
+        if (slot - now).total_seconds() / 60 < MIN_LEAD_MIN:
+            continue
+        subprocess.run(["git", "pull", "--rebase", "origin", "main"], capture_output=True)
+        rows = run([(slot, label)], now)
+        append(rows)
+        rebuild_summary()
+        git_save()
+        print(f"Read {label}: {len(rows)} rows", flush=True)
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--target", help='check this slot now, e.g. "2026-12-08 19:00" (Eastern)')
+    p.add_argument("--wait-hours", type=float,
+                   help="stay up this long, reading each slot a few minutes before it starts")
+    p.add_argument("--lead", type=int, default=READ_LEAD_MIN, help="minutes before each slot to read it")
     a = p.parse_args()
+    if a.wait_hours:
+        wait_mode(a.wait_hours, a.lead)
+        return
     now = dt.datetime.now(ET).replace(second=0, microsecond=0)
     if a.target:
         slot = dt.datetime.strptime(a.target, "%Y-%m-%d %H:%M").replace(tzinfo=ET)

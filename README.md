@@ -3,9 +3,10 @@
 Checks the public online booking calendars of nearby golf simulator venues
 for slots every day at 9 AM, 11 AM, 1 PM, 3 PM, 5 PM, 7 PM and 9 PM, for six
 weeks (Dec 8 2026 to Jan 16 2027), and logs how many bays are booked. It reads
-each slot only in its last few minutes: runs are scheduled 16, 12, 8 and 4
-minutes before every slot, and the last reading before the start is the final
-one, so last-minute bookings count. Readings taken more than 20 minutes early
+each slot only in its last few minutes: long-running GitHub jobs wait through
+the day and read every slot 4 minutes before it starts (backup jobs read it again
+3 minutes before), and the last reading before the start is the final one, so
+last-minute bookings count. Readings taken more than 20 minutes early
 (from before Dec 11 evening) are kept in the log but not counted.
 
 | Venue | Bays tracked | Source |
