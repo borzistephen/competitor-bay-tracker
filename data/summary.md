@@ -113,6 +113,12 @@ Bays that could not be booked for a 1-hour slot at the target time, from the las
 | 2026-12-11 21:00 | Fri 9 PM | Paradise Family Golf | 3 | 4 (+2 closed) | 75% | 7 |
 | 2026-12-11 21:00 | Fri 9 PM | The Clubhouse Middleton | has space | ? | n/a | 7 |
 | 2026-12-11 21:00 | Fri 9 PM | X-Golf Methuen | 4 | 8 | 50% | 7 |
+| 2026-12-12 13:00 | Sat 1 PM | Back Nine Southborough | 0 | 4 | 0% | 7 |
+| 2026-12-12 13:00 | Sat 1 PM | Fairways On High | 0 | 7 | 0% | 7 |
+| 2026-12-12 13:00 | Sat 1 PM | Matchplay Andover | 5 | 8 | 62% | 7 |
+| 2026-12-12 13:00 | Sat 1 PM | Paradise Family Golf | 4 | 4 (+2 closed) | 100% | 7 |
+| 2026-12-12 13:00 | Sat 1 PM | The Clubhouse Middleton | has space | ? | n/a | 7 |
+| 2026-12-12 13:00 | Sat 1 PM | X-Golf Methuen | 6 | 8 | 75% | 7 |
 
 ## Average by time slot
 
@@ -152,6 +158,11 @@ Bays that could not be booked for a 1-hour slot at the target time, from the las
 | Fri 9 PM | Matchplay Andover | 88% | 1 |
 | Fri 9 PM | Paradise Family Golf | 75% | 1 |
 | Fri 9 PM | X-Golf Methuen | 50% | 1 |
+| Sat 1 PM | Back Nine Southborough | 0% | 1 |
+| Sat 1 PM | Fairways On High | 0% | 1 |
+| Sat 1 PM | Matchplay Andover | 62% | 1 |
+| Sat 1 PM | Paradise Family Golf | 100% | 1 |
+| Sat 1 PM | X-Golf Methuen | 75% | 1 |
 | Thu 1 PM | Back Nine Southborough | 75% | 1 |
 | Thu 1 PM | Fairways On High | 14% | 1 |
 | Thu 1 PM | Matchplay Andover | 25% | 1 |
@@ -209,6 +220,7 @@ Bays that could not be booked for a 1-hour slot at the target time, from the las
 | Fri 5 PM | The Clubhouse Middleton | full 0 of 1 times | 1 |
 | Fri 7 PM | The Clubhouse Middleton | full 0 of 1 times | 1 |
 | Fri 9 PM | The Clubhouse Middleton | full 0 of 1 times | 1 |
+| Sat 1 PM | The Clubhouse Middleton | full 0 of 1 times | 1 |
 | Thu 1 PM | The Clubhouse Middleton | full 0 of 1 times | 1 |
 | Thu 11 AM | The Clubhouse Middleton | full 0 of 1 times | 1 |
 | Thu 3 PM | The Clubhouse Middleton | full 0 of 1 times | 1 |
