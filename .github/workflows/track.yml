@@ -27,6 +27,8 @@ permissions:
 
 jobs:
   check:
+    # Waiter runs sleep for hours, which only costs nothing on a public repo.
+    if: ${{ !github.event.repository.private || github.event.inputs.target != '' }}
     runs-on: ubuntu-latest
     timeout-minutes: 350
     steps:
