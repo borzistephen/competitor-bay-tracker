@@ -4110,3 +4110,37 @@ checked_at_et,minutes_before,slot,slot_label,venue,bay,status
 2026-12-15 18:57,3,2026-12-15 19:00,Tue 7 PM,Matchplay Andover,Bay 6,booked
 2026-12-15 18:57,3,2026-12-15 19:00,Tue 7 PM,Matchplay Andover,Bay 7,booked
 2026-12-15 18:57,3,2026-12-15 19:00,Tue 7 PM,Matchplay Andover,Private Suite,booked
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Fairways On High,Sim 1,open
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Fairways On High,Sim 2,open
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Fairways On High,Sim 3 ( 18 + Back Bar Area ),open
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Fairways On High,Sim 4 ( 18 + Back Bar Area ),open
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Fairways On High,Sim 5 ( 18 + Back Bar Area ),open
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Fairways On High,Sim 6,open
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Fairways On High,Sim 7,open
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Paradise Family Golf,Simulator Suite 1,open
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Paradise Family Golf,Simulator Suite 2,booked
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Paradise Family Golf,Simulator Suite 3,booked
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Paradise Family Golf,Simulator Studio Suite 4,booked
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Paradise Family Golf,Pavillion 1,closed
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Paradise Family Golf,Pavillion 2,closed
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,The Clubhouse Middleton,Any bay,space
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,X-Golf Methuen,Bay 1,open
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,X-Golf Methuen,Bay 2 - RH Only,open
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,X-Golf Methuen,Bay 3,booked
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,X-Golf Methuen,Bay 4,open
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,X-Golf Methuen,Bay 5,open
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,X-Golf Methuen,Bay 6,open
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,X-Golf Methuen,Bay 7,open
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,X-Golf Methuen,Private Bay,booked
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Back Nine Southborough,B2 - Sponsored by DSC Auto,booked
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Back Nine Southborough,B3,booked
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Back Nine Southborough,B4,open
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Back Nine Southborough,B5,open
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Matchplay Andover,Bay 1,booked
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Matchplay Andover,Bay 2,booked
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Matchplay Andover,Bay 3,booked
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Matchplay Andover,Bay 4,booked
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Matchplay Andover,Bay 5,booked
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Matchplay Andover,Bay 6,booked
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Matchplay Andover,Bay 7,open
+2026-12-15 20:56,4,2026-12-15 21:00,Tue 9 PM,Matchplay Andover,Private Suite,booked
