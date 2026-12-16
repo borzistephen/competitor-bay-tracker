@@ -293,6 +293,12 @@ Bays that could not be booked for a 1-hour slot at the target time, from the las
 | 2026-12-16 15:00 | Wed 3 PM | Paradise Family Golf | 0 | 4 (+2 closed) | 0% | 3 |
 | 2026-12-16 15:00 | Wed 3 PM | The Clubhouse Middleton | has space | ? | n/a | 3 |
 | 2026-12-16 15:00 | Wed 3 PM | X-Golf Methuen | 2 | 8 | 25% | 3 |
+| 2026-12-16 17:00 | Wed 5 PM | Back Nine Southborough | 2 | 4 | 50% | 4 |
+| 2026-12-16 17:00 | Wed 5 PM | Fairways On High | 2 | 7 | 29% | 4 |
+| 2026-12-16 17:00 | Wed 5 PM | Matchplay Andover | 2 | 8 | 25% | 4 |
+| 2026-12-16 17:00 | Wed 5 PM | Paradise Family Golf | 0 | 4 (+2 closed) | 0% | 4 |
+| 2026-12-16 17:00 | Wed 5 PM | The Clubhouse Middleton | has space | ? | n/a | 4 |
+| 2026-12-16 17:00 | Wed 5 PM | X-Golf Methuen | 2 | 8 | 25% | 4 |
 
 ## Average by time slot
 
@@ -494,10 +500,11 @@ Bays that could not be booked for a 1-hour slot at the target time, from the las
 | Wed 3 PM | Matchplay Andover | 50% | 2 |
 | Wed 3 PM | Paradise Family Golf | 12% | 2 |
 | Wed 3 PM | X-Golf Methuen | 25% | 1 |
-| Wed 5 PM | Back Nine Southborough | 100% | 1 |
-| Wed 5 PM | Fairways On High | 100% | 1 |
-| Wed 5 PM | Matchplay Andover | 12% | 1 |
-| Wed 5 PM | Paradise Family Golf | 0% | 1 |
+| Wed 5 PM | Back Nine Southborough | 75% | 2 |
+| Wed 5 PM | Fairways On High | 64% | 2 |
+| Wed 5 PM | Matchplay Andover | 19% | 2 |
+| Wed 5 PM | Paradise Family Golf | 0% | 2 |
+| Wed 5 PM | X-Golf Methuen | 25% | 1 |
 | Wed 7 PM | Back Nine Southborough | 100% | 1 |
 | Wed 7 PM | Fairways On High | 0% | 1 |
 | Wed 7 PM | Matchplay Andover | 100% | 1 |
@@ -546,6 +553,6 @@ Bays that could not be booked for a 1-hour slot at the target time, from the las
 | Wed 1 PM | The Clubhouse Middleton | full 0 of 2 times | 2 |
 | Wed 11 AM | The Clubhouse Middleton | full 0 of 1 times | 1 |
 | Wed 3 PM | The Clubhouse Middleton | full 0 of 2 times | 2 |
-| Wed 5 PM | The Clubhouse Middleton | full 0 of 1 times | 1 |
+| Wed 5 PM | The Clubhouse Middleton | full 0 of 2 times | 2 |
 | Wed 7 PM | The Clubhouse Middleton | full 0 of 1 times | 1 |
 | Wed 9 PM | The Clubhouse Middleton | full 0 of 1 times | 1 |
