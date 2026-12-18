@@ -371,6 +371,12 @@ Bays that could not be booked for a 1-hour slot at the target time, from the las
 | 2026-12-18 13:00 | Fri 1 PM | Paradise Family Golf | 3 | 4 (+2 closed) | 75% | 3 |
 | 2026-12-18 13:00 | Fri 1 PM | The Clubhouse Middleton | has space | ? | n/a | 3 |
 | 2026-12-18 13:00 | Fri 1 PM | X-Golf Methuen | 4 | 8 | 50% | 3 |
+| 2026-12-18 15:00 | Fri 3 PM | Back Nine Southborough | 0 | 0 (1 errors) | n/a | 3 |
+| 2026-12-18 15:00 | Fri 3 PM | Fairways On High | 1 | 7 | 14% | 3 |
+| 2026-12-18 15:00 | Fri 3 PM | Matchplay Andover | 8 | 8 | 100% | 3 |
+| 2026-12-18 15:00 | Fri 3 PM | Paradise Family Golf | 1 | 4 (+2 closed) | 25% | 3 |
+| 2026-12-18 15:00 | Fri 3 PM | The Clubhouse Middleton | has space | ? | n/a | 3 |
+| 2026-12-18 15:00 | Fri 3 PM | X-Golf Methuen | 5 | 8 | 62% | 3 |
 
 ## Average by time slot
 
@@ -387,10 +393,10 @@ Bays that could not be booked for a 1-hour slot at the target time, from the las
 | Fri 11 AM | Paradise Family Golf | 75% | 2 |
 | Fri 11 AM | X-Golf Methuen | 75% | 1 |
 | Fri 3 PM | Back Nine Southborough | 75% | 1 |
-| Fri 3 PM | Fairways On High | 0% | 1 |
-| Fri 3 PM | Matchplay Andover | 50% | 1 |
-| Fri 3 PM | Paradise Family Golf | 25% | 1 |
-| Fri 3 PM | X-Golf Methuen | 25% | 1 |
+| Fri 3 PM | Fairways On High | 7% | 2 |
+| Fri 3 PM | Matchplay Andover | 75% | 2 |
+| Fri 3 PM | Paradise Family Golf | 25% | 2 |
+| Fri 3 PM | X-Golf Methuen | 44% | 2 |
 | Fri 5 PM | Back Nine Southborough | 100% | 1 |
 | Fri 5 PM | Fairways On High | 0% | 1 |
 | Fri 5 PM | Matchplay Andover | 50% | 1 |
@@ -597,7 +603,7 @@ Bays that could not be booked for a 1-hour slot at the target time, from the las
 | Wed 9 PM | X-Golf Methuen | 38% | 1 |
 | Fri 1 PM | The Clubhouse Middleton | full 0 of 2 times | 2 |
 | Fri 11 AM | The Clubhouse Middleton | full 0 of 2 times | 2 |
-| Fri 3 PM | The Clubhouse Middleton | full 0 of 1 times | 1 |
+| Fri 3 PM | The Clubhouse Middleton | full 0 of 2 times | 2 |
 | Fri 5 PM | The Clubhouse Middleton | full 0 of 1 times | 1 |
 | Fri 7 PM | The Clubhouse Middleton | full 0 of 1 times | 1 |
 | Fri 9 PM | The Clubhouse Middleton | full 0 of 1 times | 1 |
