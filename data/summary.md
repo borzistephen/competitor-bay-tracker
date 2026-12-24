@@ -599,6 +599,12 @@ Bays that could not be booked for a 1-hour slot at the target time, from the las
 | 2026-12-23 21:00 | Wed 9 PM | Paradise Family Golf | 4 | 4 (+2 closed) | 100% | 3 |
 | 2026-12-23 21:00 | Wed 9 PM | The Clubhouse Middleton | has space | ? | n/a | 3 |
 | 2026-12-23 21:00 | Wed 9 PM | X-Golf Methuen | 2 | 8 | 25% | 3 |
+| 2026-12-24 13:00 | Thu 1 PM | Back Nine Southborough | 1 | 4 | 25% | 4 |
+| 2026-12-24 13:00 | Thu 1 PM | Fairways On High | 0 | 7 | 0% | 4 |
+| 2026-12-24 13:00 | Thu 1 PM | Matchplay Andover | 8 | 8 | 100% | 4 |
+| 2026-12-24 13:00 | Thu 1 PM | Paradise Family Golf | 1 | 4 (+2 closed) | 25% | 4 |
+| 2026-12-24 13:00 | Thu 1 PM | The Clubhouse Middleton | has space | ? | n/a | 4 |
+| 2026-12-24 13:00 | Thu 1 PM | X-Golf Methuen | 8 | 8 | 100% | 4 |
 
 ## Average by time slot
 
@@ -735,11 +741,11 @@ Bays that could not be booked for a 1-hour slot at the target time, from the las
 | Sun 9 PM | Back Nine Southborough | 12% | 2 |
 | Sun 9 PM | Matchplay Andover | 62% | 2 |
 | Sun 9 PM | Paradise Family Golf | 12% | 2 |
-| Thu 1 PM | Back Nine Southborough | 75% | 2 |
-| Thu 1 PM | Fairways On High | 7% | 2 |
-| Thu 1 PM | Matchplay Andover | 31% | 2 |
-| Thu 1 PM | Paradise Family Golf | 0% | 2 |
-| Thu 1 PM | X-Golf Methuen | 25% | 1 |
+| Thu 1 PM | Back Nine Southborough | 58% | 3 |
+| Thu 1 PM | Fairways On High | 5% | 3 |
+| Thu 1 PM | Matchplay Andover | 54% | 3 |
+| Thu 1 PM | Paradise Family Golf | 8% | 3 |
+| Thu 1 PM | X-Golf Methuen | 62% | 2 |
 | Thu 11 AM | Back Nine Southborough | 38% | 2 |
 | Thu 11 AM | Fairways On High | 57% | 2 |
 | Thu 11 AM | Matchplay Andover | 25% | 2 |
@@ -855,7 +861,7 @@ Bays that could not be booked for a 1-hour slot at the target time, from the las
 | Sun 11 AM | The Clubhouse Middleton | full 0 of 2 times | 2 |
 | Sun 3 PM | The Clubhouse Middleton | full 0 of 2 times | 2 |
 | Sun 5 PM | The Clubhouse Middleton | full 0 of 2 times | 2 |
-| Thu 1 PM | The Clubhouse Middleton | full 0 of 2 times | 2 |
+| Thu 1 PM | The Clubhouse Middleton | full 0 of 3 times | 3 |
 | Thu 11 AM | The Clubhouse Middleton | full 0 of 2 times | 2 |
 | Thu 3 PM | The Clubhouse Middleton | full 0 of 2 times | 2 |
 | Thu 5 PM | The Clubhouse Middleton | full 0 of 2 times | 2 |
